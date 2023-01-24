@@ -1,3 +1,3 @@
 # VNyan documentation
 
-[[Callback nodes|CallbackNodes]]
+[[Callback nodes|Callback Nodes]]
