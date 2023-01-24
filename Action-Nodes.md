@@ -50,3 +50,20 @@ Post-processing etc effects
 ## Ambient Light
 
 # Parameters
+Nodes for controlling parameters
+## Set Param
+## Param Operation
+## Param Math
+## Volume to Param
+## Blendshape to Param
+## Randomize Param
+## Transform to Param
+## Lerp Vector
+## DateTime to Param
+
+# Array Operations
+Nodes for managing arrays
+## Enqueue Array
+## Dequeue Array
+## Reset Array
+## Count Array
