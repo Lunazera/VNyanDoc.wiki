@@ -58,3 +58,19 @@ Triggers on chat commands starting with !-character.
 > Exclude specific username from triggering
 
 # Other Callbacks
+## WebSocket
+Triggers on websocket commands
+## Hotkey
+Triggers on global hotkey press
+## Timer
+Triggers on timer
+## Trigger
+Triggers with Call Trigger-node
+## Application Start
+Triggers on application start
+## Avatar Loaded
+Triggers after loading avatar
+## World Loaded
+Triggers after loading world
+# Collision
+Triggers on collision
