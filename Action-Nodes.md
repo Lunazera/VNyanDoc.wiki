@@ -1,39 +1,70 @@
 # Action Triggers
 Nodes that perform same action on every execution
 ## Throw Item
+Throw item at avatar
 ## Food
+Spawn food item
 ## Drop Item
+Drop item on avatar
 ## Confetti
+Blast confetti
 ## Bonk
+Bonk avatar with baseball bat
 ## Headpat
+Headpat avatar
 ## Yeet
+Yeet avatar
 ## Play Sound
+Play sound effect
 ## Load Avatar
+Load avatar file
 ## Load World
+Load world
 ## Camera
+Swap active camera
 ## Start Timer
+Start a timer
 ## Call Trigger
+Execute trigger either in-place or next frame
 ## Websocket Message
+Send websocket-message to specified server
 ## Bone Reset
+Reset a humanoid bone
 ## Object Reset
+Reset avatar's child object by name
 ## Blendshape Tracking
+Set blendshape tracking status
 
 # Toggles
 Props that can be turned on/off by triggering the same node multiple times
 ## Toggle Prop
+Set prop visibility
 ## Spinner
+Spin avatar around
 ## Water
+Turn on water
 ## Slime
+Turn on slime
 ## Blendshape
+Set blendshape override value
 ## Wind
+Turn on VRM springbone wind
 ## Bone Rotation
+Set humanoind bone rotation
 ## Bone Scale
+Set humanoid bone scale
 ## Object Position
+Set Avatar's child object's position
 ## Object Rotation
+Set Avatar's child object's rotation
 ## Object Scale
+Set Avatar's child object's scale
 ## Time Scale
+Adjust physics time scale
 ## Object Visibility
+Set Avatar's child object's visibility
 ## Emote Dropper
+Adjust Twitch emote dropper settings
 
 # Effects
 Post-processing etc effects
@@ -47,23 +78,37 @@ Post-processing etc effects
 ## Lens Distorion
 ## Color Grading
 ## Direct Light
+Adjust directional light settings
 ## Ambient Light
+Adjust ambient light settings
 
 # Parameters
 Nodes for controlling parameters
 ## Set Param
+Set parameter value
 ## Param Operation
+Simple parameter math operations
 ## Param Math
 ## Volume to Param
+Read volume level to parameter
 ## Blendshape to Param
+Read blendshape value to parameter
 ## Randomize Param
+Randomize parameter value
 ## Transform to Param
+Read object's transform to parameters
 ## Lerp Vector
+Lerp position or angle vectors
 ## DateTime to Param
+Read date or time component to parameter
 
 # Array Operations
 Nodes for managing arrays
 ## Enqueue Array
+Enqueue decimal value to array
 ## Dequeue Array
+Dequeue array value to parameter
 ## Reset Array
+Clear array
 ## Count Array
+Return amount of items in array to parameter
