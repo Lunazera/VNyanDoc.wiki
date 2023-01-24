@@ -22,3 +22,39 @@ Triggers on bits received. Built-in parameter [message] contains amount of bits.
 ## Subscriptions
 Triggers once per subscription.
 
+## Follows
+Triggers on new follow.
+
+## Raids
+Triggers on incoming raids.
+
+### Node Fields
+**Min Raiders**
+> Minimum amount of raiders to trigger
+
+**Max Raiders**
+> Maximum amount of raiders to trigger
+
+## Hype Train
+Triggers on Hype Train status change.
+
+### Node Fields
+**Train Status**
+> Status of hype train to trigger.
+
+## Commands
+Triggers on chat commands starting with !-character.
+### Node Fields
+**Command**
+> Command to trigger
+
+**Userlevel**
+> Userlevel required to trigger
+
+**Allowed username**
+> Only allow specific username to trigger
+
+**Excluded username**
+> Exclude specific username from triggering
+
+# Other Callbacks
