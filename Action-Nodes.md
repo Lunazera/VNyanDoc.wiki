@@ -7,7 +7,7 @@ Throw item at avatar
 > List of items. Loaded from items\throwables-directory
 
 **Amount of throw**
-> Amount of itemsm to throw or parameter
+> Amount of items to throw or parameter
 
 **Destroy after seconds**
 > Seconds after which item will be removed. Can also take parameter
@@ -23,6 +23,16 @@ Throw item at avatar
 
 ## Food
 Spawn food item
+### Node Fields
+**Position**
+> Point where to spawn the food
+
+**Items**
+> List of items. Loaded from items\edibles-directory
+
+**Item Tag**
+> Item tag for Collision-node's filtering. Empty = not in use
+
 ## Drop Item
 Drop item on avatar
 ## Confetti
