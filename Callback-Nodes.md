@@ -1,6 +1,9 @@
 # Twitch Callbacks
 ## Channel Points
 Triggers on channel point redeems.
+### Parameters
+**[message]**
+> Contains redeem message converted to number
 
 ### Node Fields
 **Redeem Name**
@@ -60,12 +63,25 @@ Triggers on chat commands starting with !-character.
 # Other Callbacks
 ## WebSocket
 Triggers on websocket commands
+### Node Fields
+**Command Text**
+> Command to trigger
+
 ## Hotkey
 Triggers on global hotkey press
+
 ## Timer
 Triggers on timer
+### Node Fields
+**Timer Name**
+> Name of the timer to trigger on
+
 ## Trigger
 Triggers with Call Trigger-node
+### Node Fields
+**Trigger Name**
+> Trigger Name to trigger on
+
 ## Application Start
 Triggers on application start
 ## Avatar Loaded
@@ -74,3 +90,9 @@ Triggers after loading avatar
 Triggers after loading world
 # Collision
 Triggers on collision
+### Node Fields
+**Collision Type**
+> Collision type to trigger on
+
+**Item Tag Filter**
+> Filter by item type specified in item spawn-node. Empty will trigger on every item.
