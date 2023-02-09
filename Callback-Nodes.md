@@ -68,12 +68,13 @@ Triggers on Hype Train status change.
 
 ## Commands
 Triggers on chat commands starting with !-character.
+### Parameters
+**&lt;username&gt;**
+> Contains user's Twitch display name
+
 ### Node Fields
 **Command**
 > Command to trigger
-
-**&lt;username&gt;**
-> Contains user's Twitch display name
 
 **Userlevel**
 > Userlevel required to trigger
@@ -86,13 +87,14 @@ Triggers on chat commands starting with !-character.
 
 ## Chat message
 Triggers on every chat message
-### Node Fields
+### Parameters
 **&lt;username&gt;**
 > Contains user's Twitch display name
 
 **&lt;message&gt;**
 > Contains the chat message
 
+### Node Fields
 **Userlevel**
 > Userlevel required to trigger
 
