@@ -1,0 +1,21 @@
+# Parameters in VNyan
+VNyan supports both numeric and text parameters. Most nodes in the application work only with specific type of parameters so pay attention to what parameter type you're supposed to use.
+
+# Parameter Types
+## Numeric Parameters
+The value of numeric parameters in VNyan can be accessed by putting the parameter name in square brackets like _[example]_. Numeric parameters default to value 0 so you'll be able to read parameter value even if it hasn't been initialized.
+
+## Timer Parameters
+The value of active timers can be read with timer parameters. To access a timer's value you can use syntax like {example}. If the timer doesn't exist the parameter will return value of 0.
+
+## Text Parameters
+The latest parameter addition to VNyan are the text parameters. The value of text parameters can be accessed with angle brackets like &lt;example&gt;
+
+# Builtin parameters
+VNyan comes with various builtin parameters - some which contain value only when linked to a specific callback node.
+* [message] often contains numerical data related to the signaling callback node
+* [message2] may contain additional numerical data related to callback node
+* [message3] may contain additional numerical data related to callback node
+* [heartrate] contains current heart rate
+* &lt;username&gt; contains user's name when signeld by twitch callback nodes
+* &lt;message&gt; contains text related to callback node. With Twitch nodes this is often the chat message
