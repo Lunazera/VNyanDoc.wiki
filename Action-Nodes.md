@@ -21,6 +21,9 @@ Throw item at avatar
 **Item Tag**
 > Item tag for Collision-node's filtering. Empty = not in use
 
+**Scale**
+> Scale multiplier to apply to the items
+
 ## Food
 Spawn food item
 ### Node Fields
