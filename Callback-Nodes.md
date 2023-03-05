@@ -140,3 +140,12 @@ Triggers on collision
 
 **Item Tag Filter**
 > Filter by item type specified in item spawn-node. Empty will trigger on every item.
+
+## Leap Motion Status
+Triggers whenever tracking status of hands change
+### Node Fields
+**Hand**
+> Which hand to react to
+
+**Tracking Status**
+> Which status to react to
