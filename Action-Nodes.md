@@ -24,6 +24,18 @@ Throw item at avatar
 **Scale**
 > Scale multiplier to apply to the items
 
+**Throw Direction**
+> Specify direction where items are thrown from
+
+**Throw Target**
+> Throw target avatar bone
+
+**Throw Height**
+> Height added to throw target
+
+**Force**
+> Force applied to throwable
+
 ## Food
 Spawn food item
 ### Node Fields
@@ -38,6 +50,34 @@ Spawn food item
 
 ## Drop Item
 Drop item on avatar
+### Node Fields
+**Item*
+> List of items. Loaded from items\droppables-directory
+
+**Destroy after seconds**
+> Seconds after which item will be removed. Can also take parameter
+
+**Amount**
+> Amount of items to drop or parameter
+
+**Random Spawn**
+> Randomize spawning instead of directly dropping on avatar
+
+**Volume**
+> Volume multiplier applied to all audio sources in thrown items
+
+**Override Mass**
+> Override mass specified in droppable's rigidbody
+
+**Override Drag**
+> Override drag specified in droppable's rigidbody
+
+**Item Tag**
+> Item tag for Collision-node's filtering. Empty = not in use
+
+**Scale**
+> Scale multiplier for items
+
 ## Confetti
 Blast confetti
 ## Bonk
@@ -46,6 +86,13 @@ Bonk avatar with baseball bat
 Headpat avatar
 ## Yeet
 Yeet avatar
+### Node Fields
+**Yeet Power*
+> Amount of power to apply to the yeet
+
+**Seconds to respawn*
+> Seconds to wait until respawning
+
 ## Play Sound
 Play sound effect
 ## Load Avatar
