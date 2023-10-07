@@ -11,6 +11,9 @@ The value of active timers can be read with timer parameters. To access a timer'
 ## Text Parameters
 The latest parameter addition to VNyan are the text parameters. The value of text parameters can be accessed with angle brackets like &lt;example&gt;
 
+## Converting Parameters
+Certain Nodes allow conversion between parameter types. To convert text parameter to numeric parameter, the Set Parameter-node should be used. In a similar manner, Set Text Parameter-node can convert numeric parameter to text.
+
 # Builtin parameters
 VNyan comes with various builtin parameters - some which contain value only when linked to a specific callback node. The help-file of each callback node contains information on which builtin parameters are supported.
 * [message] often contains numerical data related to the signaling callback node
