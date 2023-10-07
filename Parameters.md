@@ -12,10 +12,11 @@ The value of active timers can be read with timer parameters. To access a timer'
 The latest parameter addition to VNyan are the text parameters. The value of text parameters can be accessed with angle brackets like &lt;example&gt;
 
 # Builtin parameters
-VNyan comes with various builtin parameters - some which contain value only when linked to a specific callback node.
+VNyan comes with various builtin parameters - some which contain value only when linked to a specific callback node. The help-file of each callback node contains information on which builtin parameters are supported.
 * [message] often contains numerical data related to the signaling callback node
 * [message2] may contain additional numerical data related to callback node
 * [message3] may contain additional numerical data related to callback node
 * [heartrate] contains current heart rate
+* [heartpercent] percentage (0.0-1.0) of heart rate between 30-300
 * &lt;username&gt; contains user's name when signeld by twitch callback nodes
 * &lt;message&gt; contains text related to callback node. With Twitch nodes this is often the chat message
