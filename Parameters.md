@@ -1,4 +1,6 @@
 # Parameters in VNyan
+Parameters in VNyan are names that can be assigned values. These values can then be accessed through the names by wrapping them in correct kind of brackets.
+
 VNyan supports both numeric and text parameters. Most nodes in the application work only with specific type of parameters so pay attention to what parameter type you're supposed to use.
 
 # Parameter Types
