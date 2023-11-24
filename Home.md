@@ -3,7 +3,10 @@
 ## Parameters
 * [[How parameters work?|Parameters]]
 
-## Node types
-* [[Callback nodes|Callback Nodes]]
-* [[Action nodes|Action Nodes]]
-* [[Conditional nodes|Conditional Nodes]]
+## Nodes
+VNyan uses an easy to use Node Graph-based interface allowing you to design chat interactions, model movements, and more!
+
+### Node Types
+* [[Callback nodes|Callback Nodes]] - Nodes that send trigger on different events.
+* [[Action nodes|Action Nodes]] - Nodes that apply an action or effect when triggered.
+* [[Gateway Nodes|Conditional Nodes]] - Extra nodes with more specific or complex operations
