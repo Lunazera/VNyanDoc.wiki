@@ -1,12 +1,21 @@
 # VNyan documentation
+VNyan uses an easy to use Node Graph-based interface allowing you to design chat interactions, model movements, and more!
 
-## Parameters
-* [[How parameters work?|Parameters]]
+## Graphs
+
+VNyan graphs are separated pages for your node setups. They be exported and loaded, allowing for sharing with others.
+
+Graphs can be rearranged using the arrows on the top right of the menu and can be toggled off, preventing them from running. The graph order can dictate the order that nodes execute, which may sometimes be relevant if two graphs are connected in some way by using the same parameters, triggers, or if they activate nodes that override each other.
 
 ## Nodes
-VNyan uses an easy to use Node Graph-based interface allowing you to design chat interactions, model movements, and more!
+Nodes are the main building blocks of VNyan Graphs. They can any number of input sockets and output sockets depending on each node's function. Wires can be drawn between the input and output sockets of other nodes to chain when and how different nodes activate.
+
+You can connect multiple wires to each socket. The order that nodes are wired into a socket generally dictates the order that the nodes execute. However, this is not always reliable and the order can sometimes change on application restart or when loading the graph (if the order is important for your graph setup, the **Ordered Execution** node should be used).
 
 ### Node Types
 * [[Callback nodes|Callback Nodes]] - Nodes that send trigger on different events.
 * [[Action nodes|Action Nodes]] - Nodes that apply an action or effect when triggered.
 * [[Gateway and Other Nodes|Conditional Nodes]] - Conditional Nodes and Nodes with more specific or complex operations
+
+## Parameters
+* [[How parameters work?|Parameters]]
