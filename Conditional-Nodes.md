@@ -33,7 +33,8 @@ There are two comparisons made by this node. First, it checks if Value 1 equals 
 - **Operation** - Set the logic operation. Options include AND, OR, XOR, NAND, NOR, and XNOR.
 - **Case Insensitive** - Toggle to use case insensitive comparison
 
-#### Example
+**Example**
+
 With settings 5, 2, 5, and AND, the Logic Filter node would output False. With settings 5, 2, 5, and OR, the Logic Filter node would output true. 
 
 ## Filter Volume
