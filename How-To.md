@@ -12,9 +12,11 @@ The VNyan address will be the following, with [PORT] being replaced by your port
 ```
 ws://localhost:[PORT]/vnyan
 ```
-[[https://github.com/Lunazera/VNyanDoc/blob/37f3d25e751917b1d7d70c2930f8c0465c92c0fb/images/howto/example_websocket_1.png|alt=websocket1]]
-
+Below is an image of what this will look like in StreamDeck:
 [[https://github.com/Lunazera/VNyanDoc/blob/37f3d25e751917b1d7d70c2930f8c0465c92c0fb/images/howto/example_websocket_2.png|alt=websocket2]]
 
+In VNyan, make a WebSocket Command node and put the same text that you entered as the Message. Now, anytime that button is pressed, this node will trigger. You can now wire it to what you need. Below is an example of a WebSocket toggle to toggle the Fun blendshape clip:
+[[https://github.com/Lunazera/VNyanDoc/blob/37f3d25e751917b1d7d70c2930f8c0465c92c0fb/images/howto/example_websocket_1.png|alt=websocket1]]
 
-Tutorial on using WebSockets to set up VNyan buttons on StreamDecks: https://youtu.be/EEgqxriPWMM?si=9_DEqX30DN6LoTvl
+
+Tutorial on using WebSockets to set up VNyan buttons on StreamDeck: https://youtu.be/EEgqxriPWMM?si=9_DEqX30DN6LoTvl
