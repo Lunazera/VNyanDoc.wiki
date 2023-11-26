@@ -155,7 +155,17 @@ Swap active camera
 
 
 ## Start Timer
-Start a timer
+Starts a timer with the given name for specified duration of time. Once the timer ends  it'll trigger a [[Timer|Callback-Nodes#Timer]] callback node.
+- **Timer Name** - Timer to set.
+- **Milliseconds to Trigger** - Milliseconds to wait to trigger named timer nodes. Can also take *[parameters]*.
+
+**Notes**
+
+Generally works by checking every frame if **Milliseconds to Trigger** has elapsed. This means that there is a lower limit for how short you can make timers based on framerate. For example, 60fps means that each frame runs every 16.667ms, making this the fastest the timer can run. However, setting the timer to be smaller than this limit reduced variance.
+
+Setting the timer to 0ms will ensure that the timer will trigger every frame. For graphs that you want to have running constantly and don't want skipping to occur, for instance if you are animating bone rotations on your avatar, best practice is to set the timer for 0ms.
+
+
 ## Call Trigger
 Execute trigger either in-place or next frame
 ## Websocket Message

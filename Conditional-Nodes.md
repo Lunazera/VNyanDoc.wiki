@@ -59,7 +59,7 @@ To use this node make sure to connect Pulsoid.
 - ***Current HR*** - Displays current heart rate.
 
 ## Filter Hotkey
-Chooses output socket based on whether the specified hotkey is pressed or not. If pressed, then the first output is chosen. If not, then the second output is chosen.
+Chooses output socket based on whether the specified hotkey is pressed or not at  the time when the node is triggered. If pressed, then the first output is chosen. If not, then the second output is chosen.
 
 
 - **Set Hotkey** - Choose your specified hotkey by pressing the button and inputting the key on your keyboard. Accepts most keyboard inputs except for TAB, Caps Lock, or punctuations like the semi-colon, period, etc. CTRL, ALT and SHIFT can be used as modifiers with other keys.
