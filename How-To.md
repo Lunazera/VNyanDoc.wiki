@@ -12,9 +12,9 @@ The VNyan address will be the following, with [PORT] being replaced by your port
 ```
 ws://localhost:[PORT]/vnyan
 ```
-[[https://github.com/Lunazera/VNyanDoc/images/howto/example_websocket_1.png|alt=websocket1]]
+[[https://github.com/Lunazera/VNyanDoc/blob/37f3d25e751917b1d7d70c2930f8c0465c92c0fb/images/howto/example_websocket_1.png|alt=websocket1]]
 
-[[https://github.com/Lunazera/VNyanDoc/images/howto/example_websocket_2.png|alt=websocket2]]
+[[https://github.com/Lunazera/VNyanDoc/blob/37f3d25e751917b1d7d70c2930f8c0465c92c0fb/images/howto/example_websocket_2.png|alt=websocket2]]
 
 
 Tutorial on using WebSockets to set up VNyan buttons on StreamDecks: https://youtu.be/EEgqxriPWMM?si=9_DEqX30DN6LoTvl
