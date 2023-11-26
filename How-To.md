@@ -1,9 +1,9 @@
 ## How to set up Toggles or Hotkeys
 If you want to set different hotkeys or buttons to toggle blendshapes, animations, or anything else, you can do so with either the `Hotkey` node or the `WebSocket` node. 
 
-The `Hotkey` node can be linked to trigger with specific keyboard inputs, but it will not work if the program is in GPU Priority mode or running with admin privileges. 
+The `Hotkey`[[Hotkey|Conditional-Nodes#hotkey]] node can be linked to trigger with specific keyboard inputs, but it will not work if the program is in GPU Priority mode or running with admin privileges. 
 
-The `WebSocket` node triggers with specified messages received via WebSocket from other programs, like the StreamDeck or Streamer.bot. To use this node, you will need to activate the WebSockets Receiver under `Settings > Misc > WebSockets`. 
+The `WebSocket`[[WebSocket|Conditional-Nodes#websocket]] node triggers with specified messages received via WebSocket from other programs, like the StreamDeck or Streamer.bot. To use this node, you will need to activate the WebSockets Receiver under `Settings > Misc > WebSockets`. 
 
 ### StreamDeck Buttons
 To set up buttons on your StreamDeck that send websocket commands, you will need to install a WebSocket plugin from Elgato's Marketplace. Then make a new WebSocket Message button. Put the VNyan address in URL, and what you want your toggle message to be in Message. This message can be anything, it just needs to match what will be put in the VNyan node.
