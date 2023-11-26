@@ -192,7 +192,24 @@ Set blendshape override value
 ## Wind
 Turn on VRM springbone wind
 ## Bone Rotation
-Set humanoind bone rotation
+Set bone's rotation, overriding tracking and animations.
+- **Bone to Rotate** - Avatar bone to rotate
+- **Space** - Space in which bone should be rotated (World or Local)
+- **Rotation X/Y/Z** - Rotation's X/Y/Z-component in Euler-angles
+- **Smooth Time** - Time to smooth the rotation in milliseconds. Can also take a *[parameter]*
+- **Is Toggle** - Should this node be treated as a toggle?
+
+## Additive Bone Rotation
+Adds rotation to bone after tracking and animations.
+- **Bone to Rotate** - Avatar bone to rotate
+- **Space** - Space in which bone should be rotated (World or Local)
+- **Rotation X/Y/Z** - Rotation's X/Y/Z-component in Euler-angles
+- **Smooth Time** - Time to smooth the rotation in milliseconds. Can also take a *[parameter]*
+
+**Note**
+These nodes do not stack or add with each other. If you have multiple Additive Bone Rotation nodes targeting the same bone, only one will apply for the final result, overwriting the others.
+
+
 ## Bone Scale
 Set humanoid bone scale
 ## Object Position

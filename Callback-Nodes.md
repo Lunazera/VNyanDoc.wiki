@@ -108,6 +108,12 @@ Triggers on the Start Timer node.
 **Builtin Parameters**
 - *{timer name}* - Contains the named timer's value.
 
+**Note**
+
+If there are multiple Timer callback nodes with the same name, the nodes will trigger in the order that they were created. Graph order generally dictates Timer node creation order on load, so if you are using the same timer for multiple graphs then they should activate in order left to right.
+
+In cases where two differently named Timer callback noded are either wired into the node, or access the same parameter, or trigger nodes that would overwrite each other like Bone Rotation nodes, the Timer that is created *first* in memory takes priority. Order of execution will be first based on the order that timers are wired, then on  graph order. What matters is when the Timer is named and put into memory.
+
 ## Trigger
 Triggers with Call Trigger-node
 - **Trigger Name** - Trigger Name to trigger on
