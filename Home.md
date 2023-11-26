@@ -34,7 +34,7 @@ Each profile itself is another folder with similar organization.
 
 ## Profiles
 
-As of version 1.1.2, VNyan supports having multiple launch profiles. Each profile has its own settings, node-graphs, and environment allowing for multiple instances of VNyan to run at the same time.
+As of version 1.1.2, VNyan supports having multiple launch profiles. Each profile has its own settings, node graphs, and environment, allowing for multiple instances of VNyan to run at the same time.
 
 Profiles work through command line arguments. All you have to do is pass a command line argument to VNyan when starting it.
 
@@ -51,4 +51,11 @@ echo Launching VNyan with different profile
 VNyan.exe -p ExampleProfile
 ```
 
-You can also set up shortcuts for VNyan.exe and put the `-p ExampleProfile` command line code at the end of the Target line.
+You can also set up shortcuts for VNyan.exe and put `-p ExampleProfile` at the end of the Target line.
+
+## GPU Priority Mode
+If you experience lag with VNyan, you can start it in GPU Priority mode. There is a cmd file `VNyan_GPUPriority.cmd` that you can run instead of VNyan.exe which will open using this setting. This will also run VNyan with Administrator privileges.
+
+Alternatively, you can create a shortcut for VNyan.exe and put `-gpu` at the end of the Target line. Just make sure to also set VNyan to run with Admin privileges.
+
+Note that due to how Windows admin mode works, the Hotkey node will not be able to read keyboard inputs then VNyan is out of focus. You will still be able to use Websocket triggers and those can be set up in place of hotkeys.
