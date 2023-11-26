@@ -9,6 +9,8 @@ Graphs can be rearranged using the arrows on the top right of the menu and can b
 
 Graphs are saved as JSON files.
 
+You can navigate in graphs by dragging with the middle mouse button, and zooming in and out with the scroll wheel.
+
 ## Nodes
 Nodes are the main building blocks of VNyan Graphs. They can any number of input sockets and output sockets depending on each node's function. Wires can be drawn between the input and output sockets of other nodes to chain when and how different nodes activate.
 
