@@ -124,7 +124,7 @@ Triggers on application start
 Triggers after loading avatar
 ## World Loaded
 Triggers after loading world
-# Collision
+## Collision
 Triggers on collision
 - **Collision Type** - Collision type to trigger on
 - **Item Tag Filter** - Filter by item type specified in item spawn-node. Empty will trigger on every item.
