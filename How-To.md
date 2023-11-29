@@ -1,3 +1,5 @@
+# FAQ
+
 ## How to set up Toggles or Hotkeys
 If you want to set different hotkeys or buttons to toggle blendshapes, animations, or anything else, you can do so with either the `Hotkey` node or the `WebSocket` node. 
 
@@ -24,4 +26,24 @@ In VNyan, make a WebSocket Command node and put the same text that you entered a
 Tutorial on using WebSockets to set up VNyan buttons on StreamDeck: https://youtu.be/EEgqxriPWMM?si=9_DEqX30DN6LoTvl
 
 ## How to set up Arm Tracking
+
+# Example Graphs
+Here are a bunch of example graphs for you to use as reference in your projects! Feel free to adapt or modify any of these
+
+## Count Words Example
+This graph takes in a string as *\<input>*, lets you set a word in *\<wordToFind>*, and counts how many times the word appears in your input. Could be used to filter chat messages to see how many times certain key words appear.
+
+[Count Words Graph](https://github.com/Lunazera/VNyanDoc/examples/CountStringExample.json)
+
+[[https://github.com/Lunazera/VNyanDoc/blob/fc87fa24bf134157e3cfaa2af97e795f16fe6149/examples/CountStringExample.png|alt=countwordsgraph]]
+
+
+## Lovense Motion Example
+This graph uses the motion of your model's right hand to make your connected Lovense device vibrate. 
+
+There are two components to this. The first (purple nodes) uses a loop to check the change in position (calculated as *[DeltaPos]*) of your right hand bone. It uses a buffer parameter to have a gradual increase and decrease depending on whether your hand is in motion or not. It has a polling rate of 100ms so to give time to detect the motion; if we used 0ms here, then the *[DeltaPos]* would only ever be very small and change very rapidly.
+
+The second component (red nodes) is a separate loop that applies the calculated *[MovementBuffer]* to vibration strength.
+
+[Lovense Motion Graph](https://github.com/Lunazera/VNyanDoc/examples/LovenseMotionExample.json)
 
