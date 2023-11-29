@@ -2,96 +2,71 @@
 Nodes that perform same action on every execution
 ## Throw Item
 Throw item at avatar
-### Node Fields
-**Items**
-> List of items. Loaded from items\throwables-directory
 
-**Amount of throw**
-> Amount of items to throw or parameter
+- **Items** - List of items. Loaded from the items\throwables folder
+- **Amount of throw** - Amount of items to throw or parameter
+- **Destroy after seconds** - Seconds after which item will be removed. Can also take parameter
+- **Flinch Power** - Amount of head flinch to apply on hit. 0 = none, 1 = max
+- **Volume** - Volume multiplier applied to all audio sources in thrown items
+- **Item Tag** - Item tag for Collision-node's filtering. Empty = not in use
+- **Scale** - Scale multiplier to apply to the items
+- **Throw Direction** - Specify direction where items are thrown from
+- **Throw Target** - Throw target avatar bone
+- **Throw Height** - Height added to throw target
+- **Force** - Force applied to throwable
 
-**Destroy after seconds**
-> Seconds after which item will be removed. Can also take parameter
-
-**Flinch Power**
-> Amount of head flinch to apply on hit. 0 = none, 1 = max
-
-**Volume**
-> Volume multiplier applied to all audio sources in thrown items
-
-**Item Tag**
-> Item tag for Collision-node's filtering. Empty = not in use
-
-**Scale**
-> Scale multiplier to apply to the items
-
-**Throw Direction**
-> Specify direction where items are thrown from
-
-**Throw Target**
-> Throw target avatar bone
-
-**Throw Height**
-> Height added to throw target
-
-**Force**
-> Force applied to throwable
+## Bubble
+Fires 2D images from camera towards Avatar
 
 ## Food
-Spawn food item
-### Node Fields
-**Position**
-> Point where to spawn the food
+Spawns food item in either avatar's hand or floating around the head. Food items are loaded from the items\edibles folder
 
-**Items**
-> List of items. Loaded from items\edibles-directory
-
-**Item Tag**
-> Item tag for Collision-node's filtering. Empty = not in use
+- **Position** - Point where to spawn the food
+- **Items** - List of items. Loaded from items\edibles-directory
+- **Item Tag** - Item tag for Collision-node's filtering. Empty = not in use
 
 ## Drop Item
 Drop item on avatar
-### Node Fields
-**Item**
-> List of items. Loaded from items\droppables-directory
 
-**Destroy after seconds**
-> Seconds after which item will be removed. Can also take parameter
-
-**Amount**
-> Amount of items to drop or parameter
-
-**Random Spawn**
-> Randomize spawning instead of directly dropping on avatar
-
-**Volume**
-> Volume multiplier applied to all audio sources in thrown items
-
-**Override Mass**
-> Override mass specified in droppable's rigidbody
-
-**Override Drag**
-> Override drag specified in droppable's rigidbody
-
-**Item Tag**
-> Item tag for Collision-node's filtering. Empty = not in use
-
-**Scale**
-> Scale multiplier for items
+- **Item** - List of items. Loaded from items\droppables-directory
+- **Destroy after seconds** - Seconds after which item will be removed. Can also take parameter
+- **Amount** - Amount of items to drop or parameter
+- **Random Spawn** - Randomize spawning instead of directly dropping on avatar
+- **Volume** - Volume multiplier applied to all audio sources in thrown items
+- **Override Mass** - Override mass specified in droppable's rigidbody
+- **Override Drag** - Override drag specified in droppable's rigidbody
+- **Item Tag** - Item tag for Collision-node's filtering. Empty = not in use
+- **Scale** - Scale multiplier to apply to the items
 
 ## Confetti
-Blast confetti
-## Bonk
-Bonk avatar with baseball bat
-## Headpat
-Headpat avatar
-## Yeet
-Yeet avatar
-### Node Fields
-**Yeet Power**
-> Amount of power to apply to the yeet
+Blasts a confetti effect at your avatar. 
 
-**Seconds to respawn**
-> Seconds to wait until respawning
+For custom confetti, it's recommended to use custom Throwable Items instead.
+
+## Bonk
+Bonks avatar with baseball bat.
+
+For a custom bonk effect, you could use the [[Props|Props]] system instead.
+
+## Headpat
+Does a simple headpat animation
+
+For a custom headpat effect, you could use the [[Props|Props]] system instead.
+
+## Yeet
+Yeets the avatar in ragdoll mode.
+- **Yeet Power** - Amount of power to apply to the yeet
+- **Seconds to respawn** - Seconds to wait until respawning
+- **Yeet Direction** - Direction to yeet your avatar (Backwards, Forwards, Left, or Right)
+
+## Flinch
+Adds brief flinch effect to your avatar.
+
+## Add Force
+Ragdolls avatar based on exact force values
+- **Force** Amount of force applied to the axis in world space
+- **Torque Force** - Amount of torque applied along the axis in world space
+- **Seconds to respawn** - After how many seconds should the avatar resume default position
 
 ## Play Sound
 Play sound effect
@@ -191,6 +166,26 @@ Turn on slime
 Set blendshape override value
 ## Wind
 Turn on VRM springbone wind
+
+## Lovense Action
+Sends an action to Lovense toy
+
+- **Action** - Action to send
+- **Strength** - Integer value for strength of action. For most actions this is between 0-20. For pump and depth, this is between 0-3. Does not take decimal values and will round down (for example, 2.4 will become 2.)
+- **Seconds** - Seconds to perform action. Does not support milliseconds. 0 = indefinite
+- **Stop Previous** - Stops currently running actions
+
+**Note**
+Although **Seconds** doesn't support millisecond input, you can trigger the node at intervals smaller than a second.
+
+## Lovense Preset
+Starts a preset on Lovense toy. The presets must be defined in Lovense Remote-app.
+- **Preset name** - Name of the preset. Currently only the 4 builtin presets (pulse, wave, firewoorks, earthquake) are supported by Lovense Remote
+- **Seconds** - Seconds to perform action. Does not support milliseconds. 0 = indefinite
+
+**Note**
+Although **Seconds** doesn't support millisecond input, you can trigger the node at intervals smaller than a second.
+
 ## Bone Rotation
 Set bone's rotation, overriding tracking and animations.
 - **Bone to Rotate** - Avatar bone to rotate

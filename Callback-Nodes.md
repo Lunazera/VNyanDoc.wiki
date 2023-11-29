@@ -77,6 +77,11 @@ Triggers on every chat message
 ## Kick Chat
 ## Kick Sub
 
+# Chaturbate Callbacks
+## Chaturbate Chat
+## Chaturbate Tips
+## Chaturbate Follow
+## Chaturbate Fanclub
 
 # Other Callbacks
 ## WebSocket
