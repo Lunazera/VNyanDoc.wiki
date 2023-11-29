@@ -6,6 +6,11 @@ There are a few types of props you can add: .png images, .gif animated images, v
 ## VNyan Prop object
 VNyan has it's own package bundle for props that can be made in unity using the VNyan SDK.
 
+### Prop Parameters
+VNyan Prop objects can be linked to different parameters to control or change them. These would be set in Unity when creating the prop object.
+
+For example, you could link animations in the prop to different parameter values. In VNyan, by setting or changing the specified parameter value, this will effect the prop.
+
 ## Spout2 prop
 You can load Spout2 sources as props, allowing you to bring in any source that can send Spout2. This could be other instances of VNyan, or a Live2D model from VTube Studio.
 
@@ -19,11 +24,6 @@ You can load a website or local html file as a browser prop. This could be used 
 
 There is no support for interacting with the prop, so you will not be able to click or navigate within the website itself. If a website requires login or authentication this won't work either.
 
-## Prop Controls
-### Toggle Prop Node
+# Prop Controls
+## Toggle Prop Node
 You can toggle the visibility of any prop by using the Toggle Prop node.
-
-### Prop Parameters
-VNyan Prop objects can be linked to different parameters to control or change them. These would be set in Unity when creating the prop object.
-
-For example, you could link animations in the prop to different parameter values. In VNyan, by setting or changing the specified parameter value, this will effect the prop.
