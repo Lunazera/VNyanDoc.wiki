@@ -33,7 +33,7 @@ Here are a bunch of example graphs for you to use as reference in your projects!
 ## Count Words Example
 This graph takes in a string as *\<input>*, lets you set a word in *\<wordToFind>*, and counts how many times the word appears in your input. Could be used to filter chat messages to see how many times certain key words appear.
 
-[Count Words Graph](examples/CountStringExample.json)
+[Count Words Graph](https://github.com/Lunazera/VNyanDoc/blob/fc87fa24bf134157e3cfaa2af97e795f16fe6149/examples/CountStringExample.json)
 
 [[https://github.com/Lunazera/VNyanDoc/blob/fc87fa24bf134157e3cfaa2af97e795f16fe6149/examples/CountStringExample.png|alt=countwordsgraph]]
 
@@ -45,5 +45,5 @@ There are two components to this. The first (purple nodes) uses a loop to check 
 
 The second component (red nodes) is a separate loop that applies the calculated *[MovementBuffer]* to vibration strength.
 
-[Lovense Motion Graph](https://github.com/Lunazera/VNyanDoc/examples/LovenseMotionExample.json)
+[Lovense Motion Graph](https://github.com/Lunazera/VNyanDoc/blob/fc87fa24bf134157e3cfaa2af97e795f16fe6149/examples/LovenseMotionExample.json)
 
