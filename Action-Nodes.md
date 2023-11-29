@@ -70,64 +70,63 @@ Ragdolls avatar based on exact force values
 
 ## Play Sound
 Play sound effect
-### Node Fields
-**Sound File**
-> Sound file to play (mp3, ogg o*r wav)
+- **Sound File** - Sound file to play (mp3, ogg o*r wav)
+- **Volume** - Volume multiplier
+- **Duration in milliseconds** - Milliseconds to play of the audio
+- **Fade Out in milliseconds** - Fade volume out during milliseconds
 
-**Volume**
-> Volume multiplier
-
-**Duration in milliseconds**
-> Milliseconds to play of the audio
-
-**Fade Out in milliseconds**
-> Fade volume out during milliseconds
-
+# File Loading
 ## Load Avatar
 Load avatar file
-### Node Fields
-**Avatar File**
-> Avatar file to load
+- **Avatar File** - Avatar file to load
 
 ## Load World
 Load world
-### Node Fields
-**World File**
-> World file to load
+- **World File** - World file to load
+
+# Animations
+## Set Pose
+
+## Clear Pose
+
+## Play Animation
+
+## Stop Animation
 
 ## Play MMD motion
 Plays VMD motion on avatar and camera
-### Node Fields
-**VMD File**
-> Character motion file
-
-**Camera VMD File**
-> Camera motion file. Requires Character motion to work
-
-**Music File**
-> Music to play during motion
-
-**Volume**
-> Volume multiplier for music
-
-**Lipsync from motion**
-> Apply lipsync blendshapes from motion
-
-**Head Stiffness**
-> How much the head moves according to motion
-
-**Camera Y-adjust**
-> Multiplier to move camera along Y-axis
-
-**Distance multiplier**
-> Multiplier for camera distance
+- **VMD File** - Character motion file
+- **Camera VMD File** - Camera motion file. Requires Character motion to work
+- **Music File** - Music to play during motion
+- **Volume** - Volume multiplier for music
+- **Lipsync from motion** - Apply lipsync blendshapes from motion
+- **Head Stiffness** - How much the head moves according to motion
+- **Camera Y-adjust** - Multiplier to move camera along Y-axis
+- **Distance multiplier** - Multiplier for camera distance
 
 ## Stop MMD motion
 Stops currently playing MMD motion
 
+# Camera Nodes
 ## Camera
 Swap active camera
 
+## Camera Look At
+
+## Camera Smooth
+
+## Set Focal Length
+
+# Custom Objects
+## Spawn CObject
+
+## CObject Transform
+
+## CObject Force
+
+## Destroy CObject
+
+# Trigger Nodes
 
 ## Start Timer
 Starts a timer with the given name for specified duration of time. Once the timer ends  it'll trigger a [[Timer|Callback-Nodes#Timer]] callback node.
@@ -140,17 +139,11 @@ Generally works by checking every frame if **Milliseconds to Trigger** has elaps
 
 Setting the timer to 0ms will ensure that the timer will trigger every frame. For graphs that you want to have running constantly and don't want skipping to occur, for instance if you are animating bone rotations on your avatar, best practice is to set the timer for 0ms.
 
-
 ## Call Trigger
 Execute trigger either in-place or next frame
+
 ## Websocket Message
 Send websocket-message to specified server
-## Bone Reset
-Reset a humanoid bone
-## Object Reset
-Reset avatar's child object by name
-## Blendshape Tracking
-Set blendshape tracking status
 
 # Toggles
 Props that can be turned on/off by triggering the same node multiple times
@@ -167,6 +160,8 @@ Set blendshape override value
 ## Wind
 Turn on VRM springbone wind
 
+
+# Lovense Integration
 ## Lovense Action
 Sends an action to Lovense toy
 
@@ -185,6 +180,21 @@ Starts a preset on Lovense toy. The presets must be defined in Lovense Remote-ap
 
 **Note**
 Although **Seconds** doesn't support millisecond input, you can trigger the node at intervals smaller than a second.
+
+# Avatar Settings
+
+## Blendshape Tracking
+Set blendshape tracking status
+
+## Reset ARKit
+
+## Reset All Blendshapes
+
+## Bone Reset
+Reset a humanoid bone
+
+## Object Reset
+Reset avatar's child object by name
 
 ## Bone Rotation
 Set bone's rotation, overriding tracking and animations.
@@ -207,36 +217,57 @@ These nodes do not stack or add with each other. If you have multiple Additive B
 
 ## Bone Scale
 Set humanoid bone scale
+
 ## Object Position
 Set Avatar's child object's position
 ## Object Rotation
 Set Avatar's child object's rotation
 ## Object Scale
 Set Avatar's child object's scale
-## Time Scale
-Adjust physics time scale
 ## Object Visibility
 Set Avatar's child object's visibility
+
+## Avatar Position
+
+# Various 
+## Time Scale
+Adjust physics time scale
+
 ## Emote Dropper
 Adjust Twitch emote dropper settings
+
+## Edit Twitch Redeem
+
+## Take Screenshot
+
+## Set Resolution
+
 
 # Effects
 Post-processing etc effects
 ## Digital Glitch
+## Ambient Occlusion
 ## Analog Glitch
 ## Binary
+## Grain
 ## Bloom
 ## Chromatic Aberration
+## Depth of Field
+## Motion Blur
+## Vignette
 ## Rainbow
 ## Pixelation
+## Lens Dirt
 ## Lens Distorion
 ## Color Grading
+## Negative Image
 ## Direct Light
 Adjust directional light settings
 ## Ambient Light
 Adjust ambient light settings
+## Skysphere
 
-# Parameters
+# Number Parameters
 Nodes for controlling parameters
 ## Set Param
 Set parameter value
@@ -256,7 +287,7 @@ Lerp position or angle vectors
 ## DateTime to Param
 Read date or time component to parameter
 
-# Array Operations
+# Number Arrays
 Nodes for managing arrays
 ## Enqueue Array
 Enqueue decimal value to array
@@ -266,3 +297,30 @@ Dequeue array value to parameter
 Clear array
 ## Count Array
 Return amount of items in array to parameter
+## Array to File
+
+# Text Parameters
+## Set Text Param
+## File to Text Param
+## Save Text to File
+## Split Text Param
+
+# Text Arrays
+## Enqueue TArray
+## Dequeue TArray
+## Reset TArray
+## Count TArray
+## Find TArray
+## Get TArray
+## Set TArray
+## RemoteAt TArray
+## File to TArray
+## TArray to File
+
+# Dictionaries
+## Set Dictionary Value
+## Get Dictionary Value
+## Clear Dictionary
+## Pack Dictionary
+## Unpack Dictionary
+## JSON to Dictionary
