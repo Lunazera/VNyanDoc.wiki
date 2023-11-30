@@ -27,6 +27,25 @@ Tutorial on using WebSockets to set up VNyan buttons on StreamDeck: https://yout
 
 ## How to set up Arm Tracking
 
+## How to connect T.I.T.S.
+The [Twitch Integrated Throwing System](https://remasuri3.itch.io/tits) by remasuri3 is a VTuber program for throwing 3d objects at your model. VNyan has it's own built-in throw system, but if you would like to use this as well you can use VNyan's VMC Layers.
+
+T.I.T.S. comes with a VSeeFace connection mode that will work with VNyan as well. 
+- In T.I.T.S., start the VSeeFace Connection and copy (or change) the port number 
+- In VNyan, put the port number it into one of the VMC Receiver settings. 
+- Set the *Track Spine* slider to 0.5 and all other sliders to 0.
+- In either Webcam Tracking (if you use webcam) or ARKit Tracking (if you use phone tracking), set the *Apply Spine* slider to 0.5.
+
+That should be it and you will see your model react properly!
+
+**Notes**
+
+T.I.T.S. applies its effect on your model's Spine and Chest bones, which is why we only need the Spine Slider applied. Webcam and ARKit tracking overrides VMC tracking, which is why we need to turn the sliders down on those tracking systems as well. 
+
+Node Graphs can override VMC tracking too, such as if you have a pose, animation or MMD file playing. In those cases, you would have to turn down the *Apply Spine* sliders for those nodes as well.
+
+Bone Rotation nodes will also override this tracking, but Additive Bone Rotation nodes will not.
+
 
 # External Graphs and Resources
 There are many graphs made by community members to do many different things, like adding Live2D-style movement effects, poses for gamepads or drawing tablets, and more! Most of these are shared in Suvidriel's discord server.
