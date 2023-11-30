@@ -130,3 +130,4 @@ The second component (red nodes) is a separate loop that applies the calculated 
 
 [Lovense Motion Graph](https://github.com/Lunazera/VNyanDoc/blob/fc87fa24bf134157e3cfaa2af97e795f16fe6149/examples/LovenseMotionExample.json)
 
+[[https://github.com/Lunazera/VNyanDoc/blob/5878acab5a5b569d73d85339977b3830d5135607/images/howto/example_lovensemotion.png|alt=lovensegraph]]
