@@ -25,9 +25,10 @@ In VNyan, make a WebSocket Command node and put the same text that you entered a
 
 Tutorial on using WebSockets to set up VNyan buttons on StreamDeck: https://youtu.be/EEgqxriPWMM?si=9_DEqX30DN6LoTvl
 
-## How to set up Arm Tracking
+## How to connect to SAMMI
+You can an extension for SAMMI to connect to VNyan by Swolekat here: https://github.com/swolekat/vnyan-sammi-extension/tree/v1.0.0
 
-## How to connect T.I.T.S.
+## How to connect to T.I.T.S.
 The [Twitch Integrated Throwing System](https://remasuri3.itch.io/tits) by remasuri3 is a VTuber program for throwing 3d objects at your model. VNyan has it's own built-in throw system, but if you would like to use this as well you can use VNyan's VMC Layers.
 
 T.I.T.S. comes with a VSeeFace connection mode that will work with VNyan as well. 
@@ -46,11 +47,21 @@ Node Graphs can override VMC tracking too, such as if you have a pose, animation
 
 Bone Rotation nodes will also override this tracking, but Additive Bone Rotation nodes will not.
 
+## How to connect Fingie Controller
+
+## How to use the Chat Blob droppable
+VNyan has a ChatBlob object as a droppable by default that you can use. These blobs have a text field above them that you can use to show usernames of chat members who trigger the droppable.
+
+The object looks for text from a text parameter called *\<redeemer>*. If this is not set, then you will see the text "\<redeemer>" above the object. To change this, you will need to use a Set Text Parameter node beforehand to change the *\<redeemer>* parameter to whatever you want.
+
+If you want to show the username of someone who triggered a chat blob drop (like with a twitch redeem), you could use a setup like below. The Channel Points node sets a builtin parameter called *\<username>* with the redeemer's name, so you can set that for *\<redeemer>* to show usernames above the Chat Blob.
+
+[[https://github.com/Lunazera/VNyanDoc/blob/702ca133affb6af7426559a0d3c8fd90b61e6393/images/howto/example_chatblob.png|alt=chatblob]]
+
 
 # External Graphs and Resources
 There are many graphs made by community members to do many different things, like adding Live2D-style movement effects, poses for gamepads or drawing tablets, and more! Most of these are shared in Suvidriel's discord server.
 
-## Discord Resources
 These all link directly to the relevant threads in Suvi's discord. 
 ### Live 2D-style effects
 - [Arm Sway](https://discord.com/channels/714814460010823690/1064159108447621162)
@@ -72,8 +83,8 @@ These all link directly to the relevant threads in Suvi's discord.
 - [Auto-blinking](https://discord.com/channels/714814460010823690/1083957272046227456)
 - [Volume Reactive Body Parts](https://discord.com/channels/714814460010823690/1074702734269366362)
 
-## Props
-
+### Props
+- [Pride Hearts Throwables](https://discord.com/channels/714814460010823690/1115341209779576943)
 ### Worlds
 - [Club World](https://discord.com/channels/714814460010823690/1045311740675624991)
 - [Spooky Graveyard](https://discord.com/channels/714814460010823690/1168953439825432687)

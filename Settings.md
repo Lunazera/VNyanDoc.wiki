@@ -30,3 +30,9 @@
 ## Monitor
 
 ## Help
+
+# Whitelisted Components
+- uWindowCapture
+- Cinemachine
+- Embedded Browser
+- VSFavatar
