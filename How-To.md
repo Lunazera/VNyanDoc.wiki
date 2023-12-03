@@ -27,7 +27,7 @@ Tutorial on using WebSockets to set up VNyan buttons on StreamDeck: https://yout
 
 
 ## How to Set up a Timer Loop
-If you want your graph to run continuously, you can use a [[Timer]] node that triggers itself with a [[Start Timer|Action-Nodes#start-timer]] to create a loop. This can be used if you want to continuously animate your models bones with Rotation nodes, or if you want to have something trigger when a blendshape gets past a certain value.
+If you want your graph to run continuously, you can use a [[Timer|Callback-Nodes#timer]] node that triggers itself with a [[Start Timer|Action-Nodes#start-timer]] to create a loop. This can be used if you want to continuously animate your models bones with Rotation nodes, or if you want to have something trigger when a blendshape gets past a certain value.
 
 Adding an [[Application Start|Callback-Nodes#application-start]] node will have this loop begin when VNyan starts up. Setting the **Milliseconds to trigger** to 0 ensures that this loop will run every frame.
 
@@ -37,7 +37,7 @@ Adding an [[Application Start|Callback-Nodes#application-start]] node will have 
 ## How to set up a Toggle system
 If you want to create a toggle for your graph to turn parts or all of it on or off, you can use a toggle system like in the below image. 
 
-Set up a parameter to be a "Flag" which will control the graphs on and off state. By using a [[Parameter Filter|Conditional-Nodes#filter-parameter]] node that reads this flag parameter (the green node on the bottom right), we can control whether anything connected to this runs or not.
+Set up a parameter to be a "Flag" which will control the graphs on and off state.  By using a [[Parameter Filter|Conditional-Nodes#filter-parameter]] node that reads this flag parameter (the green node on the bottom right), we can control whether anything connected to this runs or not. Using the [[Application Start|Callback-Nodes#application-start]] node we can make sure that the initial state of our toggle is "on".
 
 We can toggle this parameter to flip between on and off states using a setup like the four nodes in the middle of the image. Anytime the Toggle node is triggered, it will check the current state of your flag, and flip it.
 
