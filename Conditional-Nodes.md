@@ -1,4 +1,4 @@
-# Gateway and Other Nodes
+# Gateway Nodes
 ## Filter Blendshape
 Chooses output socket based on Blendshape Clip value.
 
@@ -36,6 +36,8 @@ There are two comparisons made by this node. First, it checks if Value 1 equals 
 **Example**
 
 With settings 5, 2, 5, and AND, the Logic Filter node would output False. With settings 5, 2, 5, and OR, the Logic Filter node would output true. 
+
+# External Input Filter Nodes
 
 ## Filter Volume
 Chooses output socket based on volume of specific input device. If volume is greater than or equal to the Volume value, then first output is chosen. Otherwise, second output is chosen.
@@ -75,11 +77,15 @@ If you want to read joystick direction input, there are built-in parameters that
 - **Right Joystick** - _gamepadrightx, _gamepadrighty
 - **Left Joystick** - _gamepadleftx, _gamepadlefty
 
+# Randomizer Nodes
+
 ## Random2 Split
 Node for randomly splitting output between 2 sockets
 
 ## Random10 Split
 Node for randomly splitting output between 10 sockets
+
+# Other Nodes
 
 ## TArray Contains
 Checks if Text Array contains item with specified case-sensitive text value. If the Text Array contains the value, then the first output is chosen. Otherwise, the second output is chosen.
