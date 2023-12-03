@@ -25,6 +25,38 @@ In VNyan, make a WebSocket Command node and put the same text that you entered a
 
 Tutorial on using WebSockets to set up VNyan buttons on StreamDeck: https://youtu.be/EEgqxriPWMM?si=9_DEqX30DN6LoTvl
 
+
+## How to Set up a Timer Loop
+If you want your graph to run continuously, you can use a timer node that triggers itself to create a loop. This can be used if you want to continuously animate your models bones with Rotation nodes, or if you want to have something trigger when a blendshape gets past a certain value.
+
+Adding an Application Start node will have this loop begin when VNyan starts up. Setting the **Milliseconds to trigger** to 0 ensures that this loop will run every frame.
+
+[[https://github.com/Lunazera/VNyanDoc/blob/2c0ee9fec62cd878c6de54cb92c8cde2883b0dba/images/howto/example_continuoustimer.png|alt=timerexample]]
+
+
+## How to set up a Toggle system
+If you want to create a toggle for your graph to turn parts or all of it on or off, you can use a toggle system like in the below image. 
+
+Set up a parameter to be a "Flag" which will control the graphs on and off state. By using a Parameter Filter node that reads this flag parameter (the green node on the bottom right), we can control whether anything connected to this runs or not.
+
+We can toggle this parameter to flip between on and off states using a setup like the four nodes in the middle of the image. Anytime the Toggle node is triggered, it will check the current state of your flag, and flip it.
+
+With this set up, you can use a Call Trigger node (black node shown in the example) in other graphs or linked to a hotkey or websocket to toggle your graph on and off.
+
+[[https://github.com/Lunazera/VNyanDoc/blob/2c0ee9fec62cd878c6de54cb92c8cde2883b0dba/images/howto/example_toggle.png|alt=toggleexample]]
+
+
+## How to use the Chat Blob droppable
+VNyan has a ChatBlob object as a droppable by default that you can use. These blobs have a text field above them that you can use to show usernames of chat members who trigger the droppable.
+
+The object looks for text from a text parameter called *\<redeemer>*. If this is not set, then you will see the text "\<redeemer>" above the object. To change this, you will need to use a Set Text Parameter node beforehand to change the *\<redeemer>* parameter to whatever you want.
+
+If you want to show the username of someone who triggered a chat blob drop (like with a twitch redeem), you could use a setup like below. The Channel Points node sets a builtin parameter called *\<username>* with the redeemer's name, so you can set that for *\<redeemer>* to show usernames above the Chat Blob.
+
+[[https://github.com/Lunazera/VNyanDoc/blob/702ca133affb6af7426559a0d3c8fd90b61e6393/images/howto/example_chatblob.png|alt=chatblob]]
+
+
+# External Connections
 ## How to connect to SAMMI
 You can an extension for SAMMI to connect to VNyan by Swolekat here: https://github.com/swolekat/vnyan-sammi-extension/tree/v1.0.0
 
@@ -48,16 +80,6 @@ Node Graphs can override VMC tracking too, such as if you have a pose, animation
 Bone Rotation nodes will also override this tracking, but Additive Bone Rotation nodes will not.
 
 ## How to connect Fingie Controller
-
-## How to use the Chat Blob droppable
-VNyan has a ChatBlob object as a droppable by default that you can use. These blobs have a text field above them that you can use to show usernames of chat members who trigger the droppable.
-
-The object looks for text from a text parameter called *\<redeemer>*. If this is not set, then you will see the text "\<redeemer>" above the object. To change this, you will need to use a Set Text Parameter node beforehand to change the *\<redeemer>* parameter to whatever you want.
-
-If you want to show the username of someone who triggered a chat blob drop (like with a twitch redeem), you could use a setup like below. The Channel Points node sets a builtin parameter called *\<username>* with the redeemer's name, so you can set that for *\<redeemer>* to show usernames above the Chat Blob.
-
-[[https://github.com/Lunazera/VNyanDoc/blob/702ca133affb6af7426559a0d3c8fd90b61e6393/images/howto/example_chatblob.png|alt=chatblob]]
-
 
 # External Graphs and Resources
 There are many graphs made by community members to do many different things, like adding Live2D-style movement effects, poses for gamepads or drawing tablets, and more! Most of these are shared in Suvidriel's discord server.
