@@ -1,7 +1,7 @@
 # Action Triggers
 Nodes that perform same action on every execution
 ## Throw Item
-[[../../tree/main/images/nodes/node_throwitem.png|alt=ThrowItemNode]]
+[[../../images/nodes/node_throwitem.png|alt=ThrowItemNode]]
 
 Throw item at avatar
 
