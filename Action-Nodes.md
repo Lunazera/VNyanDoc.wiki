@@ -170,7 +170,11 @@ Setting the timer to 0ms will ensure that the timer will trigger every frame. Fo
 Execute trigger either in-place or next frame
 
 ## Websocket Message
-Send websocket-message to specified server
+
+[[https://github.com/Lunazera/VNyanDoc/blob/535d34b17f0b9f6fba9c98cf2aae002cefcece01/images/nodes/node_websocketmessage.png|alt=WebsocketMessageNode]]
+
+Send websocket-message to specified server. To use this node, you will need to activate the WebSockets Receiver under `Settings > Misc > WebSockets`. 
+
 
 # Toggles
 Props that can be turned on/off by triggering the same node multiple times
@@ -190,6 +194,8 @@ Turn on VRM springbone wind
 
 # Lovense Integration
 ## Lovense Action
+[[https://github.com/Lunazera/VNyanDoc/blob/64831e3697d683a60147ba8bb67c10010480d89a/images/nodes/node_lovenseaction.png|alt=LovenseActionNode]]
+
 Sends an action to Lovense toy
 
 - **Action** - Action to send
@@ -201,6 +207,8 @@ Sends an action to Lovense toy
 Although **Seconds** doesn't support millisecond input, you can trigger the node at intervals smaller than a second.
 
 ## Lovense Preset
+[[https://github.com/Lunazera/VNyanDoc/blob/64831e3697d683a60147ba8bb67c10010480d89a/images/nodes/node_lovensepreset.png|alt=LovensePresetNode]]
+
 Starts a preset on Lovense toy. The presets must be defined in Lovense Remote-app.
 - **Preset name** - Name of the preset. Currently only the 4 builtin presets (pulse, wave, firewoorks, earthquake) are supported by Lovense Remote
 - **Seconds** - Seconds to perform action. Does not support milliseconds. 0 = indefinite
