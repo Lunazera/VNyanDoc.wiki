@@ -267,6 +267,7 @@ Reset avatar's child object by name
 
 ## Bone Rotation
 [[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_bonerotation.png||alt=BoneRotationNode]]
+
 Set bone's rotation, overriding tracking and animations.
 - **Bone to Rotate** - Avatar bone to rotate
 - **Space** - Space in which bone should be rotated (World or Local)
