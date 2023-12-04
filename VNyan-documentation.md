@@ -1,4 +1,7 @@
-# VNyan documentation
+# Installing VNyan with the itch.io app
+You can use the [itch.io app](https://itch.io/app) to manage your VNyan installation. This will allow you to automatically download and install new updates. Make sure that the itch.io app updates VNyan into the same installation folder rather than making new folders, or you might find that some of your settings, props and objects get unset.
+
+# Node Graph System
 VNyan uses an easy to use Node Graph-based interface allowing you to design chat interactions, model movements, and more!
 
 ## Graphs
@@ -24,7 +27,7 @@ You can connect multiple wires to each socket. The order that nodes are wired in
 ## Parameters
 * [[How parameters work?|Parameters]]
 
-## File system
+# File system
 
 VNyan saves most of it's settings in your AppData LocalLow folder.
 
@@ -34,7 +37,7 @@ Here you can find your main profile's loaded graphs named `redeems*.json` (with 
 
 Each profile itself is another folder with similar organization.
 
-## Profiles
+# Profiles
 
 As of version 1.1.2, VNyan supports having multiple launch profiles. Each profile has its own settings, node graphs, and environment, allowing for multiple instances of VNyan to run at the same time.
 
@@ -55,7 +58,7 @@ VNyan.exe -p ExampleProfile
 
 You can also set up shortcuts for VNyan.exe and put `-p ExampleProfile` at the end of the Target line.
 
-## GPU Priority Mode
+# GPU Priority Mode
 If you experience lag with VNyan, you can start it in GPU Priority mode. There is a cmd file `VNyan_GPUPriority.cmd` that you can run instead of VNyan.exe which will open using this setting. This will also run VNyan with Administrator privileges.
 
 Alternatively, you can create a shortcut for VNyan.exe and put `-gpu` at the end of the Target line. Just make sure to also set VNyan to run with Admin privileges.
