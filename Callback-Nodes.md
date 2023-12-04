@@ -85,6 +85,8 @@ Triggers on every chat message
 
 # Other Callbacks
 ## WebSocket
+[[https://github.com/Lunazera/VNyanDoc/blob/535d34b17f0b9f6fba9c98cf2aae002cefcece01/images/nodes/node_websocket.png|alt=WebsocketNode]]
+
 Triggers on WebSocket Command. To use this node, you will need to activate the WebSockets Receiver under `Settings > Misc > WebSockets`. 
 
 - **Command Text** - Node will trigger if received command equals the text
