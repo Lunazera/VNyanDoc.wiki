@@ -1,7 +1,7 @@
 # Action Triggers
 Nodes that perform same action on every execution
 ## Throw Item
-[[../../images/nodes/node_throwitem.png|alt=ThrowItemNode]]
+[[https://github.com/Lunazera/VNyanDoc/images/nodes/node_throwitem.png|alt=ThrowItemNode]]
 
 Throw item at avatar
 
