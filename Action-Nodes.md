@@ -1,6 +1,8 @@
 # Action Triggers
 Nodes that perform same action on every execution
 ## Throw Item
+[[https://github.com/Lunazera/VNyanDoc/blob/9eb4d1883f175d07e96ee3c0f39a46fac0cb9c8d/images/nodes/node_throwitem.png|alt=ThrowItemNode]]
+
 Throw item at avatar
 
 - **Items** - List of items. Loaded from the items\throwables folder
@@ -14,6 +16,7 @@ Throw item at avatar
 - **Throw Target** - Throw target avatar bone
 - **Throw Height** - Height added to throw target
 - **Force** - Force applied to throwable
+- **Time between throws** - Cooldown to stagger multiple throws, in milliseconds
 
 ## Bubble
 Fires 2D images from camera towards Avatar
@@ -76,6 +79,17 @@ Play sound effect
 - **Fade Out in milliseconds** - Fade volume out during milliseconds
 
 # File Loading
+## Play Music
+[[https://github.com/Lunazera/VNyanDoc/blob/7f6b0008d4f6f555ab9a4d764e06480870f245b2/images/nodes/node_playmusic.png|alt=PlayMusicNode]]
+
+Starts playing an audio file. Only one audio file can play at a time
+- **Sound File** - Sound file to play
+- **Volume** - Volume to use for the sound
+- **Loop** - Should the audio loop
+
+## Stop Music
+Stops the currently playing audio
+
 ## Load Avatar
 Load avatar file
 - **Avatar File** - Avatar file to load
@@ -90,8 +104,21 @@ Load world
 ## Clear Pose
 
 ## Play Animation
+[[https://github.com/Lunazera/VNyanDoc/blob/9eb4d1883f175d07e96ee3c0f39a46fac0cb9c8d/images/nodes/node_playanimation.png|alt=PlayAnimationNode]]
+
+Plays VNyan Animation on avatar
+- **Animation to Play** - Animation file from Items/Animations directory.
+- **Leap Motion after motion** - Toggling this will apply leapmotion tracking after animation playback if hands are being tracked
+- **Blend Values** - How much of animation is blended to avatar.
+
+## Set Animation Speed
+[[https://github.com/Lunazera/VNyanDoc/blob/9eb4d1883f175d07e96ee3c0f39a46fac0cb9c8d/images/nodes/node_animationspeed.png|alt=AnimationSpeedNode]]
+
+Sets animation injector playback speed
+- **Speed** - Speed to set. Can be negative as well.
 
 ## Stop Animation
+Stops currently playing VNyan motions
 
 ## Play MMD motion
 Plays VMD motion on avatar and camera
@@ -282,6 +309,15 @@ Read blendshape value to parameter
 Randomize parameter value
 ## Transform to Param
 Read object's transform to parameters
+## Tracker to Param
+[[https://github.com/Lunazera/VNyanDoc/blob/9eb4d1883f175d07e96ee3c0f39a46fac0cb9c8d/images/nodes/node_trackerparam.png|alt=TrackertoParamNode]]
+
+Copies tracker's transform to parameters
+- **Tracker to Read** - The target tracker to read
+- **Value to Read** - Whether to read the World Rotation or World Position of the tracker.
+- **Parameter for value** - Parameter name where to read the x,y, and z component value into
+
+
 ## Lerp Vector
 Lerp position or angle vectors
 ## DateTime to Param
