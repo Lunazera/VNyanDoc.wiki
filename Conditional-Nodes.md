@@ -1,6 +1,6 @@
 # Gateway Nodes
 ## Filter Blendshape
-[[https://github.com/Lunazera/VNyanDoc/blob/535d34b17f0b9f6fba9c98cf2aae002cefcece01/images/nodes/node_blendshapefilter.png|alt=BlendshapeFilterNode]]
+[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_blendshapefilter.png|alt=BlendshapeFilterNode]]
 
 Chooses output socket based on Blendshape Clip value.
 
@@ -9,7 +9,7 @@ Chooses output socket based on Blendshape Clip value.
 - **Value** - Value or *[parameter]* to set the blendshape to.
 
 ## Filter Parameter
-[[https://github.com/Lunazera/VNyanDoc/blob/535d34b17f0b9f6fba9c98cf2aae002cefcece01/images/nodes/node_parameterfilter.png|alt=ParameterFilterNode]]
+[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_parameterfilter.png|alt=ParameterFilterNode]]
 
 Chooses output socket based on comparison with numeric parameter value against another value. If the parameter is greater than the value, the first socket is chosen. If the parameter is equal to the value, the second socket is chosen. If the parameter is lesser than the value, the third socket is chosen.
 
@@ -18,7 +18,7 @@ Chooses output socket based on comparison with numeric parameter value against a
 - **Value** - Value or *[parameter]* to compare a
 
 ## Compare Text
-[[https://github.com/Lunazera/VNyanDoc/blob/535d34b17f0b9f6fba9c98cf2aae002cefcece01/images/nodes/node_comparetext.png|alt=CompareTextNode]]
+[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_comparetext.png|alt=CompareTextNode]]
 
 Compares text or parameter values and chooses one of two output sockets based on whether comparison is true or false.
 
@@ -28,7 +28,7 @@ Compares text or parameter values and chooses one of two output sockets based on
 - **Compare Value** - Text or \<text parameter> input to compare to first Text value
 
 ## Logic Filter
-[[https://github.com/Lunazera/VNyanDoc/blob/535d34b17f0b9f6fba9c98cf2aae002cefcece01/images/nodes/node_logicfilter.png|alt=LogicFilterNode]]
+[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_logicfilter.png|alt=LogicFilterNode]]
 
 Compares two values to a comparison according to a logic operation and chooses chooses one of two output sockets based on whether the operation is true or false. Can take either values or text.
 
