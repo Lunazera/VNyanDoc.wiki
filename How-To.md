@@ -16,11 +16,11 @@ ws://localhost:[PORT]/vnyan
 ```
 Below is an image of what this will look like in StreamDeck:
 
-[[https://github.com/Lunazera/VNyanDoc/blob/37f3d25e751917b1d7d70c2930f8c0465c92c0fb/images/howto/example_websocket_2.png|alt=websocket2]]
+[[https://github.com/Lunazera/VNyanDoc/blob/main/images/howto/example_websocket_2.png|alt=websocket2]]
 
 In VNyan, make a WebSocket Command node and put the same text that you entered as the Message. Now, anytime that button is pressed, this node will trigger. You can now wire it to what you need. Below is an example of a WebSocket toggle to toggle the Fun blendshape clip:
 
-[[https://github.com/Lunazera/VNyanDoc/blob/37f3d25e751917b1d7d70c2930f8c0465c92c0fb/images/howto/example_websocket_1.png|alt=websocket1]]
+[[https://github.com/Lunazera/VNyanDoc/blob/main/images/howto/example_websocket_1.png|alt=websocket1]]
 
 
 Tutorial on using WebSockets to set up VNyan buttons on StreamDeck: https://youtu.be/EEgqxriPWMM?si=9_DEqX30DN6LoTvl
@@ -31,7 +31,7 @@ If you want your graph to run continuously, you can use a [[Timer|Callback-Nodes
 
 Adding an [[Application Start|Callback-Nodes#application-start]] node will have this loop begin when VNyan starts up. Setting the **Milliseconds to trigger** to 0 ensures that this loop will run every frame.
 
-[[https://github.com/Lunazera/VNyanDoc/blob/2c0ee9fec62cd878c6de54cb92c8cde2883b0dba/images/howto/example_continuoustimer.png|alt=timerexample]]
+[[https://github.com/Lunazera/VNyanDoc/blob/main/images/howto/example_continuoustimer.png|alt=timerexample]]
 
 
 ## How to set up a Toggle system
@@ -43,7 +43,7 @@ We can toggle this parameter to flip between on and off states using a setup lik
 
 With this set up, you can use a [[Call Trigger|Action-Nodes#call-trigger]] node (black node shown in the example) in other graphs or linked to a hotkey or websocket to toggle your graph on and off.
 
-[[https://github.com/Lunazera/VNyanDoc/blob/2c0ee9fec62cd878c6de54cb92c8cde2883b0dba/images/howto/example_toggle.png|alt=toggleexample]]
+[[https://github.com/Lunazera/VNyanDoc/blob/main/images/howto/example_toggle.png|alt=toggleexample]]
 
 
 ## How to use the Chat Blob droppable
@@ -53,7 +53,7 @@ The object looks for text from a text parameter called *\<redeemer>*. If this is
 
 If you want to show the username of someone who triggered a chat blob drop (like with a twitch redeem), you could use a setup like below. The Channel Points node sets a builtin parameter called *\<username>* with the redeemer's name, so you can set that for *\<redeemer>* to show usernames above the Chat Blob.
 
-[[https://github.com/Lunazera/VNyanDoc/blob/702ca133affb6af7426559a0d3c8fd90b61e6393/images/howto/example_chatblob.png|alt=chatblob]]
+[[https://github.com/Lunazera/VNyanDoc/blob/main/images/howto/example_chatblob.png|alt=chatblob]]
 
 
 # External Connections
@@ -126,21 +126,15 @@ These all link directly to the relevant threads in Suvi's discord.
 - [Chaturbate Example](https://discord.com/channels/714814460010823690/1177869987898216511)
 - [SAMMI Extension](https://discord.com/channels/714814460010823690/1050880380955275395)
 
-
-
-
-
-
-
 # Example Graphs
 Here are a bunch of example graphs for you to use as reference in your projects! Feel free to adapt or modify any of these
 
 ## Count Words Example
 This graph takes in a string as *\<input>*, lets you set a word in *\<wordToFind>*, and counts how many times the word appears in your input. Could be used to filter chat messages to see how many times certain key words appear.
 
-[Count Words Graph](https://github.com/Lunazera/VNyanDoc/blob/fc87fa24bf134157e3cfaa2af97e795f16fe6149/examples/CountStringExample.json)
+[Count Words Graph](https://github.com/Lunazera/VNyanDoc/blob/main/examples/CountStringExample.json)
 
-[[https://github.com/Lunazera/VNyanDoc/blob/fc87fa24bf134157e3cfaa2af97e795f16fe6149/examples/CountStringExample.png|alt=countwordsgraph]]
+[[https://github.com/Lunazera/VNyanDoc/blob/main/examples/CountStringExample.png|alt=countwordsgraph]]
 
 
 ## Lovense Motion Example
@@ -150,6 +144,6 @@ There are two components to this. The first (purple nodes) uses a loop to check 
 
 The second component (red nodes) is a separate loop that applies the calculated *[MovementBuffer]* to vibration strength.
 
-[Lovense Motion Graph](https://github.com/Lunazera/VNyanDoc/blob/fc87fa24bf134157e3cfaa2af97e795f16fe6149/examples/LovenseMotionExample.json)
+[Lovense Motion Graph](https://github.com/Lunazera/VNyanDoc/blob/main/examples/LovenseMotionExample.json)
 
-[[https://github.com/Lunazera/VNyanDoc/blob/5878acab5a5b569d73d85339977b3830d5135607/images/howto/example_lovensemotion.png|alt=lovensegraph]]
+[[https://github.com/Lunazera/VNyanDoc/blob/main/images/howto/example_lovensemotion.png|alt=lovensegraph]]
