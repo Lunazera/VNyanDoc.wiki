@@ -100,8 +100,18 @@ Load world
 
 # Animations
 ## Set Pose
+[[https://github.com/Lunazera/VNyanDoc/blob/c1da39c65cac2ccfb6310cbc4a412820d3a0d0a5/images/nodes/node_pose.png|alt=PoseNode]]
+
+Loads and sets VNyan Pose on Avatar. VNyan Poses are JSON files that can be created with the VNyan SDK.
+- **Pose** - Pose JSON file. 
+- **Leap Motion after motion** - Toggling this will apply leap motion tracking after position if hands are being tracked
+- **Blend Values** - How much of pose is blended to avatar
+
+
+A tutorial for how to create VNyan Poses can be found here: https://www.youtube.com/watch?v=XWGh7iv9O6Q
 
 ## Clear Pose
+Clears the loaded VNyan Pose
 
 ## Play Animation
 [[https://github.com/Lunazera/VNyanDoc/blob/9eb4d1883f175d07e96ee3c0f39a46fac0cb9c8d/images/nodes/node_playanimation.png|alt=PlayAnimationNode]]
@@ -121,13 +131,17 @@ Sets animation injector playback speed
 Stops currently playing VNyan motions
 
 ## Play MMD motion
-Plays VMD motion on avatar and camera
+[[https://github.com/Lunazera/VNyanDoc/blob/c1da39c65cac2ccfb6310cbc4a412820d3a0d0a5/images/nodes/node_playMMD.png|alt=PlayMMDNode]]
+
+Plays VMD motion on avatar and camera. Note that not all motions play well on Unity humanoid rigs without more precise retargeting. If your motion doesnt work then it might be better to use tools like MMD4Mecanim and then add the motion to vsfavatar.
+
+This node can also add Camera VMD motion. However, Camera motion doesn't work alone.
 - **VMD File** - Character motion file
 - **Camera VMD File** - Camera motion file. Requires Character motion to work
 - **Music File** - Music to play during motion
 - **Volume** - Volume multiplier for music
 - **Lipsync from motion** - Apply lipsync blendshapes from motion
-- **Head Stiffness** - How much the head moves according to motion
+- **Head Stiffness** - How much the head moves according to motion. Some motions may move the unity humanoid rig head too much, so you can use this to decrease head movement.
 - **Camera Y-adjust** - Multiplier to move camera along Y-axis
 - **Distance multiplier** - Multiplier for camera distance
 
@@ -136,16 +150,36 @@ Stops currently playing MMD motion
 
 # Camera Nodes
 ## Camera
-Swap active camera
+[[https://github.com/Lunazera/VNyanDoc/blob/c1da39c65cac2ccfb6310cbc4a412820d3a0d0a5/images/nodes/node_camera.png|alt=CameraNode]]
+
+Swaps camera to saved camera position. Camera positons can be set in Settings.
+- **Camera** - Camera to activate
+- **Transition milliseconds** - Milliseconds it takes to move to the camera position.
 
 ## Camera Look At
+Sets Camera to look at Avatar with specific smoothing
+- **Smoothing** - How quickly the camera smooths to target. 0=instant, 1=max smoothing
+- **Distance** - Camera's distance/zoom. Takes in value between 0.2 and 15. -1=not in use.
 
 ## Camera Smooth
+Sets camera's smoothing
+- **Smoothing** - How quickly the camera reacts to movement. 0=instant, 1=max smoothing
 
 ## Set Focal Length
+Sets camera's focal length to given value
+- **Focal Length** - Value or *[parameter]* to set as the new focal length. -1=set the camera to the default value.
 
 # Custom Objects
 ## Spawn CObject
+[[https://github.com/Lunazera/VNyanDoc/blob/c1da39c65cac2ccfb6310cbc4a412820d3a0d0a5/images/nodes/node_spawncustomobject.node.png|alt=SpawnCObjectNode]]
+
+Spawns Custom Object to specific coordinates
+- **Item** - List of items that can spawn. Item will be picked randomly from the selected in the list.
+- **Destroy after seconds** - Amount of seconds until object despawns. Can be value or *[parameter]*. -1=object is not destroyed automatically.
+- **Position** - Position value or *[parameter]* along specific axis
+- **Rotation** - Rotation value or *[parameter]* along specific axis
+- **Scale** - Scale multiplier to make objects bigger/smaller
+- **Unique ID** - Value that can be used to identify this instance of the Custom Object.
 
 ## CObject Transform
 
@@ -232,6 +266,7 @@ Reset a humanoid bone
 Reset avatar's child object by name
 
 ## Bone Rotation
+[[https://github.com/Lunazera/VNyanDoc/blob/b72e7853f6758b8aff34ade22d032ffac4db72ae/images/nodes/node_bonerotation.png||alt=BoneRotationNode]]
 Set bone's rotation, overriding tracking and animations.
 - **Bone to Rotate** - Avatar bone to rotate
 - **Space** - Space in which bone should be rotated (World or Local)
@@ -240,6 +275,8 @@ Set bone's rotation, overriding tracking and animations.
 - **Is Toggle** - Should this node be treated as a toggle?
 
 ## Additive Bone Rotation
+[[https://github.com/Lunazera/VNyanDoc/blob/b72e7853f6758b8aff34ade22d032ffac4db72ae/images/nodes/node_addbonerotation.png|alt=AdditiveBoneRotationNode]]
+
 Adds rotation to bone after tracking and animations.
 - **Bone to Rotate** - Avatar bone to rotate
 - **Space** - Space in which bone should be rotated (World or Local)
