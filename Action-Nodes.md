@@ -58,7 +58,7 @@ For a custom headpat effect, you could use the [[Props|Props]] system instead.
 
 ## Yeet
 Yeets the avatar in ragdoll mode.
-- **Yeet Power** - Amount of power to apply to the yeet
+- **Yeet Power** - Amount of power to apply to the yeet. Setting to 0 will just turn your avatar into ragdoll mode.
 - **Seconds to respawn** - Seconds to wait until respawning
 - **Yeet Direction** - Direction to yeet your avatar (Backwards, Forwards, Left, or Right)
 
