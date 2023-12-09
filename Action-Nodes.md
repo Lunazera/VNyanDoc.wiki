@@ -169,6 +169,13 @@ Sets camera's smoothing
 Sets camera's focal length to given value
 - **Focal Length** - Value or *[parameter]* to set as the new focal length. -1=set the camera to the default value.
 
+## Camera Tilt
+Sideways tilt motion for camera
+
+## Camera Orbit
+Motion to rotate camera around avatar
+
+
 # Custom Objects
 ## Spawn CObject
 [[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_spawncustomobject.node.png|alt=SpawnCObjectNode]]
