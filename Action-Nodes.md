@@ -60,12 +60,12 @@ For custom confetti, it's recommended to use custom Throwable Items instead.
 ## Bonk
 Bonks avatar with baseball bat.
 
-For a custom bonk effect, you could use the [[Props|Props]] system instead.
+For a custom bonk effect, you could use the [[Props|Expressions-Colliders-Pendulums-Props#props]] system instead.
 
 ## Headpat
 Does a simple headpat animation
 
-For a custom headpat effect, you could use the [[Props|Props]] system instead.
+For a custom headpat effect, you could use the [[Props|Expressions-Colliders-Pendulums-Props#props]] system instead.
 
 ## Yeet
 Yeets the avatar in ragdoll mode.
@@ -250,7 +250,7 @@ Send websocket-message to specified server. To use this node, you will need to a
 
 
 # Toggles
-Props that can be turned on/off by triggering the same node multiple times
+Effects that can be turned on/off by triggering the same node multiple times
 ## Toggle Prop
 Set prop visibility
 ## Spinner
@@ -259,8 +259,6 @@ Spin avatar around
 Turn on water
 ## Slime
 Turn on slime
-## Blendshape
-Set blendshape override value
 ## Wind
 Turn on VRM springbone wind
 
@@ -293,6 +291,9 @@ Although **Seconds** doesn't support millisecond input, you can trigger the node
 
 ## Blendshape Tracking
 Set blendshape tracking status
+
+## Blendshape
+Set blendshape override value
 
 ## Reset ARKit
 
