@@ -404,7 +404,16 @@ Copies tracker's transform to parameters
 
 
 ## Lerp Vector
-Lerp position or angle vectors
+Lerp (Linear Interpolation) is a function that allows blending between two vectors on a linear scale with given percentage. This allows creating smooth transitions from one set of values to another.
+
+For instance, say the position of vector 1 was [5,2,0], and the position of vector 2 was [10,2,0]. With a Lerp value of 0.5, your new vector would be [7.5,2,0] halfway between the two points. 
+
+- **Lerp Type** - Whether to return the new position or the resulting angle (in degrees)
+- **Param X/Y/Z Name** - Numeric parameter names to store the new x/y/z values
+- **Lerp Value** - Lerp percentage value between 0 and 1
+- **Value X/Y/Z 1** - First vector's positional values.
+- **Value X/Y/Z 2** - Second vector's positional values.
+
 ## DateTime to Param
 Read date or time component to parameter
 
