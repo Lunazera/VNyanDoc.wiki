@@ -136,14 +136,14 @@ Replace the items in the 3 Throw Item-nodes with whatever you want to throw. Kee
 
 [Bit Dropper Graph](https://github.com/Lunazera/VNyanDoc/blob/main/examples/bitdropper.json)
 
-[[https://github.com/Lunazera/VNyanDoc/blob/main/examples/example_bitdropper.png|alt=bitdroppergraph]]
+[[https://github.com/Lunazera/VNyanDoc/blob/main/images/howto/example_bitdropper.png|alt=bitdroppergraph]]
 
 ## Count Words Example
 This graph takes in a string as *\<input>*, lets you set a word in *\<wordToFind>*, and counts how many times the word appears in your input. Could be used to filter chat messages to see how many times certain key words appear.
 
 [Count Words Graph](https://github.com/Lunazera/VNyanDoc/blob/main/examples/CountStringExample.json)
 
-[[https://github.com/Lunazera/VNyanDoc/blob/main/examples/CountStringExample.png|alt=countwordsgraph]]
+[[https://github.com/Lunazera/VNyanDoc/blob/main/images/howto/CountStringExample.png|alt=countwordsgraph]]
 
 
 ## Lovense Motion Example
