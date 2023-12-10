@@ -129,6 +129,15 @@ These all link directly to the relevant threads in Suvi's discord.
 # Example Graphs
 Here are a bunch of example graphs for you to use as reference in your projects! Feel free to adapt or modify any of these
 
+## Bit Dropper Example
+This is a sample graph that reads the amount of bits, splits them into 1 bit, 100 bit and 1000 bit throwables.
+
+Replace the items in the 3 Throw Item-nodes with whatever you want to throw. Keep in mind that 99 bits will throw 99 items while 100 throws only 1 of the 100bit items so while the number might be correct the effect is much less. You could also set the min amount to trigger to 100.
+
+[Bit Dropper Graph](https://github.com/Lunazera/VNyanDoc/blob/main/examples/bitdropper.json)
+
+[[https://github.com/Lunazera/VNyanDoc/blob/main/examples/example_bitdropper.png|alt=bitdroppergraph]]
+
 ## Count Words Example
 This graph takes in a string as *\<input>*, lets you set a word in *\<wordToFind>*, and counts how many times the word appears in your input. Could be used to filter chat messages to see how many times certain key words appear.
 

@@ -33,7 +33,9 @@ Fires 2D images from camera towards Avatar. Bubbles can be added by placing .png
 - **Direction** - Direction where to shoo the bubbles from relative to camera
 
 ## Food
-Spawns food item in either avatar's hand or floating around the head. Food items are loaded from the items\edibles folder
+Spawns food item in either avatar's hand or floating around the head. Food items are loaded from the items\edibles folder.
+
+You can adjust the placement of the food item on the right or left hand of your avatar with the sliders provided in the Colliders etc menu.
 
 - **Position** - Point where to spawn the food
 - **Items** - List of items. Loaded from items\edibles-directory
