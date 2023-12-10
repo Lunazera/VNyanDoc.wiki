@@ -8,12 +8,26 @@ VNyan supports both numeric and text parameters. Most nodes in the application w
 The value of numeric parameters in VNyan can be accessed by putting the parameter name in square brackets like _[example]_. Numeric parameters default to value 0 so you'll be able to read parameter value even if it hasn't been initialized.
 
 ### Timer Parameters
-The value of active timers can be read with timer parameters. To access a timer's value you can use syntax like {example}. If the timer doesn't exist the parameter will return value of 0.
+The value of active timers can be read with timer parameters. To access a timer's value you can use syntax like *{example}*. If the timer doesn't exist the parameter will return value of 0.
 
 ### Text Parameters
-The latest parameter addition to VNyan are the text parameters. The value of text parameters can be accessed with angle brackets like &lt;example&gt;
+Text or string parameters. The value of text parameters can be accessed with angle brackets like *&lt;example&gt;*. 
 
-### Converting Parameters
+If no parameter is set, then will return the name of the parameter when it is called elsewhere. For example, if the text parameter *\<text1>* has no value set, then when you call it elsewhere it will return the text "\<text1>".
+
+## Data Types
+More complex data containers supporting multiple values. These will not appear in the Monitor.
+
+### Numeric Arrays
+Arrays or lists with every entry being a numeric value.
+
+### Text Arrays
+Arrays or lists with every entry being a text value.
+
+### Dictionaries
+Container with key/value pairs. For instance, you could store chatter information by using the viewer's name as a key and store multiple values for relevant information for that chatter.
+
+## Converting Parameters
 Certain Nodes allow conversion between parameter types. To convert text parameter to numeric parameter, the Set Parameter-node should be used. In a similar manner, Set Text Parameter-node can convert numeric parameter to text.
 
 ## Builtin parameters

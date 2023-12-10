@@ -19,7 +19,18 @@ Throw item at avatar
 - **Time between throws** - Cooldown to stagger multiple throws, in milliseconds
 
 ## Bubble
-Fires 2D images from camera towards Avatar
+Fires 2D images from camera towards Avatar. Bubbles can be added by placing .png images inside `vnyan/Items/Bubbles`.
+
+- **Items** - Images that can be thrown
+- **Amount to throw** - Amount of bubbles to throw at avatar
+- **Flinch Power** - How much flinch to apply to avatar on collision
+- **Item Tag** - Used with Collision-node to filter item collisions by tag
+- **Scale** - Size multiplier
+- **Bubble Speed** - Speed at which bubbles move
+- **Pop Particle** - Play pop particle and effect on destruction of bubble
+- **Is Sticky** - Stick the bubble on the avatar instead of destroying it right away
+- **Sticky Destroy Time** - If sticky, milliseconds to wait after sticking before destroying
+- **Direction** - Direction where to shoo the bubbles from relative to camera
 
 ## Food
 Spawns food item in either avatar's hand or floating around the head. Food items are loaded from the items\edibles folder
@@ -172,8 +183,15 @@ Sets camera's focal length to given value
 ## Camera Tilt
 Sideways tilt motion for camera
 
+- **Active** - Whether to start or stop the effect when triggered
+- **Duration** - Milliseconds it takes to tilt the camera
+- **Tilt Angle** - Amount to tilt the camera
+
 ## Camera Orbit
-Motion to rotate camera around avatar
+Camera motion to rotate camera around avatar
+
+- **Active** - Whether to start or stop the effect when triggered
+- **Speed Multiplier** - Speed of the camera rotation around avatar
 
 
 # Custom Objects
@@ -189,10 +207,24 @@ Spawns Custom Object to specific coordinates
 - **Unique ID** - Value that can be used to identify this instance of the Custom Object.
 
 ## CObject Transform
+Moves a custom object to specific position, rotation and scale. You can specify the object using its Object ID set when spawned.
+
+- **Object ID** - Value used to identify the instance of the Custom Object.
+- **Position x/y/z**
+- **Rotation x/y/z**
+- **Scale x/y/z**
 
 ## CObject Force
+Applies force and torque to Custom Objects. Applied force can be either relative or in world space. You can specify the object using its Object ID set when spawned.
+
+- **Object ID** - Value used to identify the instance of the Custom Object.
+- **Force x/y/z**
+- **Torque x/y/z**
 
 ## Destroy CObject
+Destroys Custom Object by ID. You can specify the object using its Object ID set when spawned.
+
+- **ID to destroy** - Value used to identify the instance of the Custom Object.
 
 # Trigger Nodes
 
@@ -389,24 +421,101 @@ Return amount of items in array to parameter
 ## Array to File
 
 # Text Parameters
+[[Text Parameters|Parameters#text-parameters]] allow you to store strings in a parameter to use elsewhere. There are some text-specific nodes you can use with these parameters, like [[Compare Text|Conditional-Nodes#compare-text]] and the nodes below.
+
 ## Set Text Param
+Sets text parameter value.
+
+- **Parameter Name** - Name of the text parameter to set.
+- **Param Value** - Text to enter for parameter. Can also take *\<parameter>*.
+
 ## File to Text Param
+Loads contesnts of a text file to a text parameter.
+
+- **Text File** - Text file to read. If it doesn't exist, then no value is assigned to the parameter
+- **Result Text Parameter** - Name of parameter to receive the loaded data
+
 ## Save Text to File
+Saves text and/or parameter to a file. The file will be overwritten if it exists.
+
+- **File to Save** - Path to file
+- **Text to Save** - Text or *\<parameter>* to save
+
 ## Split Text Param
+Splits text or text parameter into Text Array. Result will be a Text Array with each index containing the text between each split point.
+
+- **Text to split** - Text or param to split
+- **Delimiter** - Specified character to split the text with
+- **TArray Name for Output** - Text Array name for split result
+
 
 # Text Arrays
+Text Arrays are arrays or lists with every entry being a text value.
+
 ## Enqueue TArray
+Enqueues or loads a new text value to the end of a Text Array.
+
+- **Array Name** - Name of the Text Array
+- **Value to Enqueue** - Value or parameter in brackets to add to the array
+
 ## Dequeue TArray
+Dequeues or unloads the topmost value from the Text Array into a text parameter. Empty array returns empty text, so if you are iterating through the array it's better to check the size of the array using [[Count TArray|Action-Nodes#count-tarray]]
+
+- **Array Name** - Name of the text array to dequeue
+- **Target Parameter** - Name of the text parameter to set
+
 ## Reset TArray
+Clears the contents of the text array
+
+- **Text Array Name** - Name of the text array to clear
+
 ## Count TArray
+Gets the size of a Text Array to a number parameter. Returns 0 if array doesn't exist.
+
+- **Array Name** - Text array to get the size from
+- **Target Parameter** - Name for the numeric parameter where to the store the value
+
 ## Find TArray
+Find-operation for Text Arrays. Tries to find the specific text value in the array and returns the index if found.
+
+- **Array Name** - Text Array's name to search
+- **Value to Find** - Text value to search for.
+- **Find Result Parameter** - Name of a numeric parameter where to store the index. Value will return -1 if not found.
+
 ## Get TArray
+Get-operation for Text Arrays. Gets value from specified index of array and returns it as a text parameter.
+
+- **Array Name** - Text Array to use
+- **Array Index** - Index to get. If out of bounds, then returns empty text.
+- **Result Parameter** - Text parameter name where to store the result
+
 ## Set TArray
-## RemoteAt TArray
+Set-operation for Text Arrays. Sets the value of an array index to specified value. Array index has to exist for this to work.
+
+- **Array Name** - Text Array to use
+- **Array Index** - Index to set
+- **Value to Set** - Text and/or parameter value to set to the Text Array index
+
+## RemoveAt TArray
+RemoveAt-operation for Text Arrays. Removes value at specific index of a Text Array.
+
+- **Array Name** - Text Array to use
+- **Array Index** - Index to remove value. If index doesn't exist then nothing will happen.
+
+
 ## File to TArray
+Load text file to Text Array. Each line of text will be enqueued into the array.
+
+- **Text File** - Text file to load
+- **Result Text Array** - Name of the array where to load the data. Array will be cleared first.
+
+
 ## TArray to File
+Saves contents of a Text Array to a file. The file will be overwritten if it exists.
 
 # Dictionaries
+Container with key/value pairs. For instance, you could store chatter information by using the viewer's name as a key and store multiple values for relevant information for that chatter.
+
 ## Set Dictionary Value
 ## Get Dictionary Value
 ## Clear Dictionary
