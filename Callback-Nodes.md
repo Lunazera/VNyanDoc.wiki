@@ -1,4 +1,6 @@
 # Twitch Callbacks
+
+Twitch callbacks use the EventSub API and require authentication with Twitch. You must click Login Twitch in the UI and authenticate VNyan before these will work.
 ## Channel Points
 Triggers on Twitch Channel Point redeem. Make sure to first create a redeem in Twitch's channel points page.
 
@@ -56,6 +58,7 @@ Triggers on chat commands starting with !-character.
 
 ## Chat message
 Triggers on every chat message
+
 - **Userlevel** - Userlevel required to trigger
 - **Allowed username** - Only allow specific username to trigger
 - **Excluded username** - Exclude specific username from triggering
@@ -64,6 +67,11 @@ Triggers on every chat message
 - *&lt;username&gt;* - Contains user's Twitch display name
 - *&lt;message&gt;* - Contains the chat message
 
+## Ad Break
+Triggered when an ad starts playing
+
+**Builtin Parameters**
+- *\[message]* - Length of the ad break in seconds
 
 # Youtube Callbacks
 ## Youtube Command
@@ -78,10 +86,40 @@ Triggers on every chat message
 ## Kick Sub
 
 # Chaturbate Callbacks
+Chaturbate requires authentication via a Token URL. To login to Chaturbate, go to VNyan's `Settings > Chaturbate` and click "Generate Auth Token". Copy and paste the whole Token URL into the field.
+
 ## Chaturbate Chat
+Triggers whenever a message is typed to Chaturbate Chat.
+
+- **Allowed username** - Exaxt username required to trigger
+- **Userlevel** - Userlevel required to trigger
+
+**Builtin Parameters**
+- *\<username>* - Author of the message
+- *\<message>* - Chat message
+
 ## Chaturbate Tips
+Triggered when Chaturbate tips are received
+
+- **Min Tokens** - Minimum tokens to trigger
+- **Max Tokens** - Maximum tokens to trigger
+
+**Builtin Parameters**
+- *\[message]* - Contains amount of tokens
+- *\<username>* - Contains user's name
+- *\<message>* - Contains message passed along with tips
+
 ## Chaturbate Follow
+Triggers on new Chaturbate follow
+
+**Builtin Parameters**
+- *\<username>* - Contains follower's username
+
 ## Chaturbate Fanclub
+Triggers when user joins Chaturbate fanclub
+
+**Builtin Parameters**
+- *\<username>* - Contains fanclup member's username
 
 # Other Callbacks
 ## WebSocket
