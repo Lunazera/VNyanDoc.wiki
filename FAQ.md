@@ -29,7 +29,7 @@ The second is **NEB (Not Enough Blendshape)**. You can use this to quickly add f
 
 https://www.youtube.com/watch?v=ZQh7BQ_qQYE
 
-#### If you have VRM0 models
+#### Extra step if you have VRM0 models
 There is a quick part 2 with a final step to do to set up the blendshape clips, which VNyan will need to see in order to access the blendshapes 
 
 https://www.youtube.com/watch?v=Q1_obTcE_uE 
