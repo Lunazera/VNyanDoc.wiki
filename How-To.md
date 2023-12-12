@@ -57,6 +57,10 @@ If you want to show the username of someone who triggered a chat blob drop (like
 
 
 # External Connections
+## How to connect to VTSPog
+
+## How to connect Leap Motion
+
 ## How to connect to SAMMI
 You can an extension for SAMMI to connect to VNyan by Swolekat here: https://github.com/swolekat/vnyan-sammi-extension/tree/v1.0.0
 
