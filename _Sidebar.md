@@ -15,6 +15,7 @@
 ## [[How to]]
 ## [[FAQ]]
 
+## [[Community Resources]]
 ## [[Plugins]]
 
 ## [[Release Notes]]
