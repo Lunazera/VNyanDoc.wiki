@@ -9,7 +9,11 @@ If VNyan is not in the list you'll have to click on the "New Rule...". Select Pr
 
 
 ## Why did my props disappear?
-VNyan props require exact paths to load. If your VNyan install location has moved or if folder names have changed, this will break the link between all the prop items and their paths and you will need to re-add them. You could also find `settings.json` in [[VNyan's AppData folder|Home#file-system]], open in notepad or your text editor of choice, and change the paths manually.
+VNyan props require exact paths to load. If your VNyan install location has moved or if folder names have changed, this will break the link between all the prop items and their paths and you will need to re-add them. You can also find `settings.json` in [[VNyan's AppData folder|Home#file-system]], open in notepad or your text editor of choice, and change the paths manually.
+
+
+## Why are my model's particles (eg tears) behaving weirdly?
+VNyan's [[built-in colliders|Expressions-Colliders-Pendulums-Props#colliders]] may be interacting with your model's particles if you are using Unity's Particle System. If you go to the `Collides With` settings and change *Everything* to *Default* (with nothing else selected), then they shouldn't interact with VNyan's colliders while still following the colliders you set on your model.
 
 
 # VRoid related questions
