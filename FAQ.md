@@ -1,7 +1,13 @@
 # Frequently Asked Questions
 
+## Can I call on Parameters in different graphs?
+Yes. All data including Parameters, Trigger, and Timers are all shared between graphs.
+
+## Why are my model's eyes jiggling/not tracking properly?
+You may need to adjust your lighting. Accurate tracking depends on having your face well-lit and your phone or web camera close enough to your face to see enough detail. You can also reduce the gaze strength to minimize these issues.
+
 ## Why isn't VTubeStudio/iFacialMocap/etc connecting to VNyan?
-Firewall settings can sometimes block VMC connections and messages between VNyan and other apps and trackers. If you are finding that connections are not being made, try going through your firewall settings and adding VNyan to be allowed in inbound outbound connection lists. You will need to manually allow VNyan to receive UDP-messages from the private network profile (and sometimes the public network profile).
+Firewall settings can sometimes block VMC connections and messages between VNyan and other apps and trackers. If you are finding that connections are not being made, try going through your firewall settings and adding VNyan to be allowed in inbound outbound connection lists. You must manually allow VNyan to receive UDP-messages from the private network profile (and sometimes the public network profile).
 
 To do this you need to start "Windows Defender Firewall with Advanced Security". Go to the inbound-connections and find VNyan. Make sure it's allowed to receive the UDP in private and public (for ARKit tracking) profile like shown in the picture.
 
