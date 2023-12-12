@@ -56,6 +56,9 @@ This is the menu where you can create new blendshapes for your model by mixing t
 - Repeat all those steps, but instead, use the name "Brows Down". When you get to the last step, instead look for `Fcl_BRW_Angry`
 - Additionally, there's a Weight slider below the Shape key row. Set this to be 0.5 or 0.6 (we don't want the brows to get *too* angry looking just go down)
 
-And you're done in lender! You can use the preview sliders to see how the new blendshapes look. Export your model by going to File > Export > VRM
+And you're done in blender! You can use the preview sliders to see how the new blendshapes look. Export your model by going to File > Export > VRM
 
 Attached here is a graph setup to control these new Brow blendshapes: [VRoid Simple Brows Graph](https://github.com/Lunazera/VNyanDoc/blob/main/extras/VRoid_Simple_Brows.json)
+
+
+## How do I make my ears move/wiggle?
