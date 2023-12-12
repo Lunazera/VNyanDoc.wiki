@@ -21,14 +21,17 @@ To fix this, you'll have to add the blendshapes yourself. There are two approach
 ### Adding Brow blendshapes in Unity
 A creator called Reforge Mode has made a few free tools in Unity to do things like this!
 
-The first tool is Expression Maker. You could use this to make a Brows Up and Brows Down blendshape, and then make a control for these blendshapes in a graph.
+The first tool is **Expression Maker**. You could use this to make a Brows Up and Brows Down blendshape, and then make a control for these blendshapes in a graph.
+
 https://www.youtube.com/watch?v=zbqbPpbA-9c
 
-The second is NEB (Not Enough Blendshape). You can use this to quickly add full ARKit phone tracking (the 52 blendshapes) to your model, so you won't need the Brows Up/Down approach or that graph at all.
+The second is **NEB (Not Enough Blendshape)**. You can use this to quickly add full ARKit phone tracking (the 52 blendshapes) to your model, so you won't need the Brows Up/Down approach or that graph at all.
+
 https://www.youtube.com/watch?v=ZQh7BQ_qQYE
 
 #### If you have VRM0 models
 There is a quick part 2 with a final step to do to set up the blendshape clips, which VNyan will need to see in order to access the blendshapes 
+
 https://www.youtube.com/watch?v=Q1_obTcE_uE 
 
 
