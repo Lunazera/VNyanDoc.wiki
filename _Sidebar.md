@@ -12,7 +12,7 @@
 ### [[Conditional Nodes]]
 ### [[Parameters]]
 
-## [[How to]]
+## [[How to Guides]]
 ### [[External Connections|How-To#external-connections]]
 ### [[Examples|https://github.com/Lunazera/VNyanDoc/wiki/How-To#example-graphs]]
 ## [[FAQ]]
