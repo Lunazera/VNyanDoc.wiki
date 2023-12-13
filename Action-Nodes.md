@@ -1,5 +1,23 @@
+- [[Actions Triggers|Action-Nodes#action-triggers]]
+- [[File Loading|Action-Nodes#file-loading]]
+- [[Animations|Action-Nodes#aanimations]]
+- [[Camera Nodes|Action-Nodes#camera-nodes]]
+- [[Custom Objects|Action-Nodes#custom-objects]]
+- [[Triggers|Action-Nodes#trigger-nodes]]
+- [[Toggles|Action-Nodes#toggles]]
+- [[Lovense Integration|Action-Nodes#lovense-integration]]
+- [[Avatar Settings|Action-Nodes#avatar-settings]]
+- [[Various|Action-Nodes#various]]
+- [[Post-Processing Effects|Action-Nodes#effects]]
+- [[Number Parameters|Action-Nodes#number-parameters]]
+- [[Number Arrays|Action-Nodes#number-arrays]]
+- [[Text Parameters|Action-Nodes#text-parameters]]
+- [[Text Arrays|Action-Nodes#text-arrays]]
+- [[Dictionaries|Action-Nodes#dictionaries]]
+
 # Action Triggers
-Nodes that perform same action on every execution
+These are all nodes that will perform actions when they are triggered
+
 ## Throw Item
 [[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_throwitem.png|alt=ThrowItemNode]]
 
