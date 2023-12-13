@@ -13,7 +13,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ### [[Conditional Nodes]]
 ### [[Parameters]]
 
-## [[How to]]
+## [[How to Guides|how-to]]
 ## [[FAQ]]
 
 ## [[Plugins]]
