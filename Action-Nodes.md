@@ -130,9 +130,10 @@ Clears the loaded VNyan Pose
 [[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_playanimation.png|alt=PlayAnimationNode]]
 
 Plays VNyan Animation on avatar
-- **Animation to Play** - Animation file from Items/Animations directory.
+- **Animation to Play** - Animation file from Items/Animations directory
 - **Leap Motion after motion** - Toggling this will apply leapmotion tracking after animation playback if hands are being tracked
-- **Blend Values** - How much of animation is blended to avatar.
+- **Animate Eye Bones** - Whether animation should override eye bone rotations.
+- **Blend Values** - How much of the animation is blended to avatar
 
 ## Set Animation Speed
 [[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_animationspeed.png|alt=AnimationSpeedNode]]
