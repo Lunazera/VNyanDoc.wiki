@@ -1,3 +1,4 @@
+Types of Action Nodes:
 - [[Actions Triggers|Action-Nodes#action-triggers]]
 - [[File Loading|Action-Nodes#file-loading]]
 - [[Animations|Action-Nodes#aanimations]]
