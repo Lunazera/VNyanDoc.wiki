@@ -13,8 +13,8 @@
 ### [[Parameters]]
 
 ## [[How to Guides|how-to]]
-### [[External Connections|How-To#external-connections]]
-### [[Examples|https://github.com/Lunazera/VNyanDoc/wiki/How-To#example-graphs]]
+### [[External Connections|how-to#external-connections]]
+### [[Examples|https://github.com/Lunazera/VNyanDoc/wiki/how-to#example-graphs]]
 ## [[FAQ]]
 
 ## [[Community Resources]]
