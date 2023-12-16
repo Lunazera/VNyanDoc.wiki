@@ -1,5 +1,13 @@
 # Frequently Asked Questions
 
+## What version of Unity should I use for VNyan?
+Unity 2020.3.48
+UniVRM 0.104 (for importing/exporting VRM models)
+
+Note that this may be different for other SDK's. If you are working with VSeeFace (and vsfavatars), then it's recommended to use Unity 2019.4.31 and UniVRM 0.89
+
+
+
 ## Can I call on Parameters in different graphs?
 Yes. All data including Parameters, Trigger, and Timers are all shared between graphs.
 
