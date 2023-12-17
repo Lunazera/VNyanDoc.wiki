@@ -1,5 +1,15 @@
+# VNyan Releases
 
-## VNyan Releases
+### v1.3.0
+released December 17 2023
+- Added Camera Motions: Tilt and Orbit
+- Added hands up/down speeds to LeapMotion-setting
+- Thumbs rotated slightly for LeapMotion tracking
+- Added Twitch Ad Break-node (may require disconnecting VNyan from Twitch dashboard)
+- Added Stickiness override to Throw Item-node
+- Added Sticky time to Throw Item-node
+- Blendshape-node can now read parameters from blendshape name-field
+
 ### v1.2.9
 released December 3 2023
 - Added Play/Stop Music nodes
