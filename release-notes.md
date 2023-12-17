@@ -136,6 +136,38 @@ released August 11 2023
 - Added parameter for text following command to Twitch and Youtube Command nodes
 - Added toggle to cache VSFAvatars for faster reloading
 
+### v1.0.9b
+released January 6 2023
+- Added support for VTube Studio ARKit Eye Bones
+- Mirror now also mirrors head movements
+- Added "Arms override VMC"-toggle to override vmc hand movement with arm angle when using ARKit tracking
+
+### v1.0.9
+released January 6 2023
+- Fixed background color change on world load
+- ARKit support through VTube Studio, iFacialMocap and MeowFace
+- Removed gamepad/joystick controls affecting UI
+- Added setting to toggle off blendshape receiving through VMC
+- Fixed yeet with VRM-models when VMC not connected
+- Changed camera reset hotkey to C
+- Added Shift + R hotkey to reset ARKit tracking 
+
+
+### v1.0.8
+released December 30 2022
+- Added Pendulum Physics-system
+- Tracking based root motion is now applied to parent of hips-bone
+- Added Transform to Param-node
+- Blendshape smoothing from last position with non-toggles
+- Water-effect fixed to work without 60 fps limit
+- Cycler-node now skips empty sockets
+- Unity Cloth-component support added
+- Antialias smoothing and bloom redone
+- Screenshot-function fixed to work without spout2 active
+- Fixed mixed animations rollback (humanoit + nonhumanoid animations)
+- Added Droppable Item mass and drag overrides
+ -Added Flinch power and destruction time to throwable item-node
+
 
 ## VNyan SDK
 ### v0.0.17
