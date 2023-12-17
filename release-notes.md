@@ -166,7 +166,14 @@ released December 30 2022
 - Screenshot-function fixed to work without spout2 active
 - Fixed mixed animations rollback (humanoit + nonhumanoid animations)
 - Added Droppable Item mass and drag overrides
- -Added Flinch power and destruction time to throwable item-node
+- Added Flinch power and destruction time to throwable item-node
+
+### v1.0.1b
+released November 15 2022
+- Bloom input fields added
+- Adjusted vsfavatars to support builtin constraints
+- Scale specific axis added to prop system
+- Bit and raid node pass min value when manually signaling the node 
 
 
 ## VNyan SDK
