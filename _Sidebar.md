@@ -17,6 +17,8 @@
 ### [[Examples|https://github.com/Lunazera/VNyanDoc/wiki/how-to#example-graphs]]
 ## [[FAQ]]
 
+## [[VNYan SDK]]
+
 ## [[Community Resources]]
 ## [[Plugins]]
 
