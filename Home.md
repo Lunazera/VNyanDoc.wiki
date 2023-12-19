@@ -16,6 +16,8 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ## [[How to Guides|how-to]]
 ## [[FAQ]]
 
+## [[VNyan SDK]]
+
 ## [[Plugins]]
 
 ## [[Release Notes]]
