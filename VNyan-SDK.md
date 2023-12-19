@@ -1,4 +1,61 @@
-## Components
-### Anim Param Link
-USed to link VNyan parameters to animator float parameters that control blendtrees
 
+Recommended Unity version: Unity 2020.3.48 with UniVRM 0.104
+If you are working with the VSeeFace SDK, then it's recommended to use Unity 2019.4.31 and UniVRM 0.89
+
+## VNYan Components
+### Anim Param Link
+Used to link VNyan parameters to animator float parameters. You can use these to control blendtrees
+
+### Avatar Bone Follower
+
+### Avatar Object Follower
+
+### Avatar Transform Link
+
+### Blendshape Param Link
+
+### Call VNyan Trigger
+
+### Camera Look At
+
+### Droppable Object
+
+### Edible Item
+
+### Injected Anim
+
+### Orientation Trigger
+
+### Particle Object
+
+### Proximity Trigger
+
+### Set Browser Content
+
+### Set Browser URL
+
+### Set Layer
+
+### Set Parameter
+
+### Set Shader Float From Param
+
+### Set Text Value
+
+### Set Transform From Param
+
+### Throwable Object
+
+### UI Browser
+
+### VNyan Camera
+
+### World
+
+### World Lightmap Settings
+
+## Whitelisted Components
+- uWindowCapture
+- Cinemachine
+- Embedded Browser
+- VSFavatar
