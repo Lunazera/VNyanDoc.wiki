@@ -30,7 +30,7 @@ Container with key/value pairs. For instance, you could store chatter informatio
 ## Converting Parameters
 Certain Nodes allow conversion between parameter types. To convert text parameter to numeric parameter, the Set Parameter-node should be used. In a similar manner, Set Text Parameter-node can convert numeric parameter to text.
 
-## Builtin parameters
+## Built-in parameters
 VNyan comes with various builtin parameters - some which contain value only when linked to a specific callback node. The help-file of each callback node contains information on which builtin parameters are supported.
 * [message] often contains numerical data related to the signaling callback node
 * [message2] may contain additional numerical data related to callback node
@@ -39,6 +39,8 @@ VNyan comes with various builtin parameters - some which contain value only when
 * [heartpercent] percentage (0.0-1.0) of heart rate between 30-300
 * &lt;username&gt; contains user's name when signeld by twitch callback nodes
 * &lt;message&gt; contains text related to callback node. With Twitch nodes this is often the chat message
+* _gamepadrightx, _gamepadrighty contains x and y rotation of the Right Joystick
+* _gamepadleftx, _gamepadlefty ontains x and y rotation of the Left Joystick
 
 # OSC Parameters
 VNyan supports receiving parameters via OSC signals. You can send float (decimal) and string (text) parameters directly to VNyan from third party applications. The OSC receiver port can be set in Settings > Misc.
