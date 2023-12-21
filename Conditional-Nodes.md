@@ -62,9 +62,12 @@ Chooses output socket based on current heart rate. If heartrate is greater than 
 
 To use this node make sure to connect Pulsoid.
 
-
 - **Heart Rate** - Value to check against the heart rate. Can be a number or *[parameter]*.
 - ***Current HR*** - Displays current heart rate.
+
+**Builtin Parameters**
+- *[heartrate]* contains current heart rate
+- *[heartpercent]* percentage (0.0-1.0) of heart rate between 30-300
 
 ## Filter Hotkey
 Chooses output socket based on whether the specified hotkey is pressed or not at  the time when the node is triggered. If pressed, then the first output is chosen. If not, then the second output is chosen.
