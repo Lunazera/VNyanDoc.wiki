@@ -1,2 +1,1 @@
-# VNyan
-by Suvidriel - https://suvidriel.itch.io/vnyan
+VNyan was created by Suvidriel - https://suvidriel.itch.io/vnyan
