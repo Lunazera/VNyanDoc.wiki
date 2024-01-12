@@ -1,6 +1,38 @@
 # VNyan Settings
 
 ## Tracking Layers
+VNyan has many layers of animation that are blended and added to your model. From the initial base layer, there are separate layers for each type of tracking (Web Camera, ARKit, Leap Motion, and four VMC layers), the pose system, the animation system, the PoseLayer (used by the Expressive Body Tilt and other plugins), and the Additive Bone Rotation nodes. 
+
+Unless otherwise specified, you should assume that all tracking layers are blended after the base layer. Some exceptions to this are the PoseLayer which applies between tracking and the Additive Bone Rotation nodes, and the Pose and Animation systems which can be set to apply the Leap Motion tracking afterwards.
+
+### Base Layer
+Allows you to apply a default Arm Angle onto the base layer of your model to position your arms out of T-Pose. Root Rotation will turn the root of your model if you need to adjust your model's default angle.
+
+### Expressive Body Tilt
+Contains three sliders for Rotating, Tilting, and Lifting your model's body based on your head-tracking. Based on a graph originally developed by Nile
+
+### Web Camera Tracking
+
+### ARKit Tracking
+Takes in tracking from either VTube Studio, MeowFace or iFacialMocap
+
+### Leap Motion Tracking
+- Hand Speed sliders apply a smoothing transition between when tracking is lost and found.
+- Mirror Hands reverses the tracking between your left and right arms. Note that this will not be reflected in the Leap Motion nodes nor the builtin hand gesture parameters.
+
+### VMC Layers
+VNyan can take in four simultaneous VMC layers that you can use to bring in tracking from external sources.
+
+#### VMC Tracker Mapping
+Allows you to bind tracker names received through VMC-protocol to 32 different VNyan Tracker slots. The tracker slots can then be used with Props.
+
+To use this feature your tracker needs to be able to send Tracker transforms through VMC-protocol. The VMC-addresses used are:
+- `/VMC/Ext/Tra/Pos`
+- `/VMC/Ext/Con/Pos`
+- `/VMC/Ext/Hmd/Pos`
+
+To see a list of your tracker names, load up your avatar and connect VMC-tracking. Then open the Monitor-window and scroll to the bottom to find the VMC Tracker list.
+
 
 ## Graphics
 
