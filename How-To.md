@@ -64,6 +64,8 @@ If you want to show the username of someone who triggered a chat blob drop (like
 ## How to connect to SAMMI
 You can an extension for SAMMI to connect to VNyan by Swolekat here: https://github.com/swolekat/vnyan-sammi-extension/tree/v1.0.0
 
+## How to connect to Streamer.bot
+
 ## How to connect to T.I.T.S.
 The [Twitch Integrated Throwing System](https://remasuri3.itch.io/tits) by remasuri3 is a VTuber program for throwing 3d objects at your model. VNyan has it's own built-in throw system, but if you would like to use this as well you can use VNyan's VMC Layers.
 
