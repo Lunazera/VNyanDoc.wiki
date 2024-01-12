@@ -55,7 +55,7 @@ The first argument (name) will be the Parameter name that VNyan will store the v
 # Hand Gestures
 VNyan has hand gesture support that responds to your model's hands. It reads the local rotations of your left and right hands, so it should be compatible across different types VR trackers. The detected gestures are stored in the builtin parameters _righthandgesture and _lefthandgesture.
 
-## Supported Gestures
+## Supported Hand Gestures
 - Open hand
 - Fist
 - Pointy finger
