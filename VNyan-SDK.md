@@ -7,6 +7,10 @@ If you are working with the [VSeeFace SDK](https://github.com/emilianavt/VSeeFac
 If you require any VNyan SDK components to work on a vsfavatar, you can add them to the whitelist export in `AvatarCheck.cs` (found [here in the VSF SDK](https://github.com/emilianavt/VSeeFaceSDK/blob/master/VSF%20SDK/AvatarCheck.cs)). Or disable this check from the vsfavatar export completely. Likely the model will not work in VSeeFace anymore, but should load without issue in VNyan.
 
 ## VNyan Components
+
+## AvatarInterface
+### PoseLayer
+
 ### Anim Param Link
 Used to link VNyan parameters to animator float parameters. You can use these to control blendtrees
 
