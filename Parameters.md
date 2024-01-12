@@ -41,7 +41,7 @@ VNyan comes with various builtin parameters - some which contain value only when
 * &lt;message&gt; contains text related to callback node. With Twitch nodes this is often the chat message
 * _gamepadrightx, _gamepadrighty contains x and y rotation of the Right Joystick
 * _gamepadleftx, _gamepadlefty contains x and y rotation of the Left Joystick
-* _righthandgesture, _lefthandgesture respond to different hand gestures (open hand, fist, pointy finger, gun, and rock-n-roll)
+* _righthandgesture, _lefthandgesture respond to different hand gestures (open hand, fist, thumbs up, pointy finger, gun, and rock-n-roll)
 
 # OSC Parameters
 VNyan supports receiving parameters via OSC signals. You can send float (decimal) and string (text) parameters directly to VNyan from third party applications. The OSC receiver port can be set in Settings > Misc.
@@ -53,11 +53,12 @@ VNyan listens to either of these specific OSC-addresses:
 The first argument (name) will be the Parameter name that VNyan will store the value into. The second argument (value) will be the actual value stored in the parameter. The OSC-messages can also be bundled instead of being sent as individual messages. Note that the parameter name and value shouldn't be sent as part of the OSC-address, but as arguments.
 
 # Hand Gestures
-VNyan has hand gesture support that responds to your model's hands. It reads the local rotations of your left and right hands, so it should be compatible across different types VR trackers. The detected gestures are stored in the builtin parameters _righthandgesture and _lefthandgesture.
+VNyan has hand gesture support that responds to your model's hands. It reads the local rotations of your left and right hands after tracking is applied, so it should be compatible across different types VR trackers. The detected gestures are stored in the builtin parameters _righthandgesture and _lefthandgesture.
 
 ## Supported Hand Gestures
-- Open hand
-- Fist
-- Pointy finger
-- Finger Gun
-- Rock-n-Roll/Devil horns
+- Open hand = 0
+- Fist = 1
+- Thumbs Up = 2
+- Finger Gun = 3
+- Pointy finger = 4
+- Rock-n-Roll/Devil horns = 5
