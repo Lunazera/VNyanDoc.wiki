@@ -32,15 +32,16 @@ Certain Nodes allow conversion between parameter types. To convert text paramete
 
 ## Built-in parameters
 VNyan comes with various builtin parameters - some which contain value only when linked to a specific callback node. The help-file of each callback node contains information on which builtin parameters are supported.
-* [message] often contains numerical data related to the signaling callback node
+* [message] often contains numerical data related to the signalling callback node
 * [message2] may contain additional numerical data related to callback node
 * [message3] may contain additional numerical data related to callback node
-* [heartrate] contains current heart rate
+* [heartrate] contains the current heart rate
 * [heartpercent] percentage (0.0-1.0) of heart rate between 30-300
-* &lt;username&gt; contains user's name when signeld by twitch callback nodes
+* &lt;username&gt; contains user's name when signalled by twitch callback nodes
 * &lt;message&gt; contains text related to callback node. With Twitch nodes this is often the chat message
 * _gamepadrightx, _gamepadrighty contains x and y rotation of the Right Joystick
-* _gamepadleftx, _gamepadlefty ontains x and y rotation of the Left Joystick
+* _gamepadleftx, _gamepadlefty contains x and y rotation of the Left Joystick
+* _righthandgesture, _lefthandgesture respond to different hand gestures (open hand, fist, pointy finger, gun, and rock-n-roll)
 
 # OSC Parameters
 VNyan supports receiving parameters via OSC signals. You can send float (decimal) and string (text) parameters directly to VNyan from third party applications. The OSC receiver port can be set in Settings > Misc.
