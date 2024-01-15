@@ -67,6 +67,3 @@ Used to link VNyan parameters to animator float parameters. You can use these to
 - Cinemachine
 - Embedded Browser
 - VSFavatar
-
-# Working with VNyan SDK and VSFavatars
-VNyan components are not currently whitelisted by the VSeeFace SDK. However, you can edit the export script of the VSF SDK yourself to whitelist specific components if you wish to have them working on your model.
