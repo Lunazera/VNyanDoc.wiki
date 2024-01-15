@@ -55,8 +55,26 @@ VNyan supports NDI and tools or programs based on the NDI protocol (like MultiV)
 VNyan can be used as a web camera to be picked up by other Windows programs. You can load a background image that will be applied behind your model.
 
 ## Audio
+Volume sliders for the program as a whole, the built-in Bonk effect, and the built-in Confetti effect.
+
+### AudioLink Input
+Audio device to use for AudioLink components
+
+### Lip Sync Input
+Audio device to use for lip syncing, with Gain and Smoothing sliders. VNyan supports the base viseme blendshapes for `A`, `I`, `U`, `E`, and `O`, as well as the expanded visemes for `SIL`, `CH`,`DD`,`FF`,`KK`,`NN`,`PP`,`RR`,`SS`, and `TH`.
 
 ## Misc
+### Camera Settings
+### Position Settings
+### Springbone Wind Settings
+### Websockets
+### OSC Receiver Port
+### Additional Settings
+- Accumulate Blendshapes with Add instead of Max
+- Don't update avatar meshes when off screen
+- Allow 3rd party Mods/Plugins
+- Cache VSFAvatars for fast reload
+- Hide NSFW Integrations
 
 ## Services
 ### Twitch
