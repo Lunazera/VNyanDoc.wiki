@@ -110,6 +110,10 @@ Usually when connecting multiple wires to a single output socket, the order of e
 ## Cycler5 Split
 Splitter that advances to next socket after execution. Empty sockets are skipped.
 
+## Wait
+Waits specific milliseconds before continuing execution of output nodes. Will not stop parent node's other child nodes from execution
+- **Wait milliseconds** - Wait time in milliseconds. Number of *[parameter]*
+
 ## Message Box
 Message box for documentation within graphs.
 

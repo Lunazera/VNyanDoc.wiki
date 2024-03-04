@@ -24,10 +24,11 @@ These are all nodes that will perform actions when they are triggered
 
 Throw item at avatar
 
-- **Items** - List of items. Loaded from the items\throwables folder
-- **Amount of throw** - Amount of items to throw or parameter
-- **Destroy after seconds** - Seconds after which item will be removed. Can also take parameter
+- **Items** - List of items. Loaded from `items\throwables`
+- **Amount of throw** - Amount of items to throw. Number or *[parameter]*
+- **Destroy after seconds** - Seconds after which item will be removed. Number or *[parameter]*
 - **Flinch Power** - Amount of head flinch to apply on hit. 0 = none, 1 = max
+- **Time between throws** - Cooldown to stagger multiple throws, in milliseconds. Number or *[parameter]*
 - **Volume** - Volume multiplier applied to all audio sources in thrown items
 - **Item Tag** - Item tag for Collision-node's filtering. Empty = not in use
 - **Scale** - Scale multiplier to apply to the items
@@ -35,20 +36,22 @@ Throw item at avatar
 - **Throw Target** - Throw target avatar bone
 - **Throw Height** - Height added to throw target
 - **Force** - Force applied to throwable
-- **Time between throws** - Cooldown to stagger multiple throws, in milliseconds
+- **Sticky Override** - Applies/overrides sticky property onto your item
+- **Stick for milliseconds** - How long the sticky property applies for. Number or *[parameter]*
+
 
 ## Bubble
 Fires 2D images from camera towards Avatar. Bubbles can be added by placing .png images inside `vnyan/Items/Bubbles`.
 
 - **Items** - Images that can be thrown
-- **Amount to throw** - Amount of bubbles to throw at avatar
+- **Amount to throw** - Amount of bubbles to throw at avatar. Number or *[parameter]*
 - **Flinch Power** - How much flinch to apply to avatar on collision
 - **Item Tag** - Used with Collision-node to filter item collisions by tag
 - **Scale** - Size multiplier
 - **Bubble Speed** - Speed at which bubbles move
 - **Pop Particle** - Play pop particle and effect on destruction of bubble
 - **Is Sticky** - Stick the bubble on the avatar instead of destroying it right away
-- **Sticky Destroy Time** - If sticky, milliseconds to wait after sticking before destroying
+- **Sticky Destroy Time** - If sticky, milliseconds to wait after sticking before destroying. Number or *[parameter]*
 - **Direction** - Direction where to shoo the bubbles from relative to camera
 
 ## Food
@@ -56,20 +59,21 @@ Spawns food item in either avatar's hand or floating around the head. Food items
 
 You can adjust the placement of the food item on the right or left hand of your avatar with the sliders provided in the Colliders etc menu.
 
-- **Position** - Point where to spawn the food
-- **Items** - List of items. Loaded from items\edibles-directory
+- **Position** - Position where to spawn food (can be floating, or in left or right hand)
+- **Items** - List of items. Loaded from `items\edibles`
 - **Item Tag** - Item tag for Collision-node's filtering. Empty = not in use
+- **Scale** - Sive of food item.
 
 ## Drop Item
 Drop item on avatar
 
-- **Item** - List of items. Loaded from items\droppables-directory
-- **Destroy after seconds** - Seconds after which item will be removed. Can also take parameter
-- **Amount** - Amount of items to drop or parameter
+- **Item** - List of items. Loaded from `items\droppables`
+- **Destroy after seconds** - Seconds after which item will be removed. Number or *[parameter]*
+- **Amount** - Amount of items to drop. Number or *[parameter]*
 - **Random Spawn** - Randomize spawning instead of directly dropping on avatar
 - **Volume** - Volume multiplier applied to all audio sources in thrown items
-- **Override Mass** - Override mass specified in droppable's rigidbody
-- **Override Drag** - Override drag specified in droppable's rigidbody
+- **Override Mass** - Override mass specified in droppable's rigidbody. Number or *[parameter]*
+- **Override Drag** - Override drag specified in droppable's rigidbody. Number or *[parameter]*
 - **Item Tag** - Item tag for Collision-node's filtering. Empty = not in use
 - **Scale** - Scale multiplier to apply to the items
 
@@ -90,27 +94,27 @@ For a custom headpat effect, you could use the [[Props|Expressions-Colliders-Pen
 
 ## Yeet
 Yeets the avatar in ragdoll mode.
-- **Yeet Power** - Amount of power to apply to the yeet. Setting to 0 will just turn your avatar into ragdoll mode.
-- **Seconds to respawn** - Seconds to wait until respawning
+- **Yeet Power** - Amount of power to apply to the yeet. Setting to 0 will just turn your avatar into ragdoll mode. Number or *[parameter]*
+- **Seconds to respawn** - Seconds to wait until respawning. Number or *[parameter]*
 - **Yeet Direction** - Direction to yeet your avatar (Backwards, Forwards, Left, or Right)
 
 ## Flinch
-Adds brief flinch effect to your avatar.
+Adds brief flinch effect to your avatar. 
+- **Flinch Power** - Power is scaled from 0 to 1. Number or *[parameter]*
 
 ## Add Force
-Ragdolls avatar based on exact force values
-- **Force** Amount of force applied to the axis in world space
-- **Torque Force** - Amount of torque applied along the axis in world space
+Ragdolls avatar based on exact force values. All fields take a number or *[parameter]*
+- **Force XYZ** Amount of force applied to the axis in world space
+- **Torque Force XYZ** - Amount of torque applied along the axis in world space
 - **Seconds to respawn** - After how many seconds should the avatar resume default position
 
+# File Loading
 ## Play Sound
 Play sound effect
 - **Sound File** - Sound file to play (mp3, ogg o*r wav)
 - **Volume** - Volume multiplier
 - **Duration in milliseconds** - Milliseconds to play of the audio
 - **Fade Out in milliseconds** - Fade volume out during milliseconds
-
-# File Loading
 ## Play Music
 [[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_playmusic.png|alt=PlayMusicNode]]
 
@@ -152,13 +156,14 @@ Plays VNyan Animation on avatar
 - **Animation to Play** - Animation file from Items/Animations directory
 - **Leap Motion after motion** - Toggling this will apply leapmotion tracking after animation playback if hands are being tracked
 - **Animate Eye Bones** - Whether animation should override eye bone rotations.
-- **Blend Values** - How much of the animation is blended to avatar
+- **Blend Values** - How much of the animation is blended to each bone of the avatar
+- **Smooth milliseconds** - Number or *[parameter]*
 
 ## Set Animation Speed
 [[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_animationspeed.png|alt=AnimationSpeedNode]]
 
 Sets animation injector playback speed
-- **Speed** - Speed to set. Can be negative as well.
+- **Speed** - Speed to set for animation playback. Can be negative as well. Number or *[parameter]*
 
 ## Stop Animation
 Stops currently playing VNyan motions
@@ -186,34 +191,34 @@ Stops currently playing MMD motion
 [[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_camera.png|alt=CameraNode]]
 
 Swaps camera to saved camera position. Camera positons can be set in Settings.
-- **Camera** - Camera to activate
-- **Transition milliseconds** - Milliseconds it takes to move to the camera position.
+- **Camera** - Camera to activate. Number or *[parameter]*
+- **Transition milliseconds** - Milliseconds it takes to move to the camera position. Number or *[parameter]*
 
 ## Camera Look At
 Sets Camera to look at Avatar with specific smoothing
-- **Smoothing** - How quickly the camera smooths to target. 0=instant, 1=max smoothing
-- **Distance** - Camera's distance/zoom. Takes in value between 0.2 and 15. -1=not in use.
+- **Smoothing** - How quickly the camera smooths to target. 0=instant, 1=max smoothing. Number or *[parameter]*
+- **Distance** - Camera's distance/zoom. Takes in value between 0.2 and 15. -1=not in use. Number or *[parameter]*
 
 ## Camera Smooth
 Sets camera's smoothing
-- **Smoothing** - How quickly the camera reacts to movement. 0=instant, 1=max smoothing
-
-## Set Focal Length
-Sets camera's focal length to given value
-- **Focal Length** - Value or *[parameter]* to set as the new focal length. -1=set the camera to the default value.
+- **Smoothing** - How quickly the camera reacts to movement. 0=instant, 1=max smoothing. Number or *[parameter]*
 
 ## Camera Tilt
 Sideways tilt motion for camera
 
 - **Active** - Whether to start or stop the effect when triggered
-- **Duration** - Milliseconds it takes to tilt the camera
-- **Tilt Angle** - Amount to tilt the camera
+- **Duration** - Milliseconds it takes to tilt the camera. Number or *[parameter]*
+- **Tilt Angle** - Amount to tilt the camera. Number or *[parameter]*
 
 ## Camera Orbit
 Camera motion to rotate camera around avatar
 
 - **Active** - Whether to start or stop the effect when triggered
 - **Speed Multiplier** - Speed of the camera rotation around avatar
+
+## Set Focal Length
+Sets camera's focal length to given value
+- **Focal Length** - Value to set as the new focal length. -1=set the camera to the default value. Number or *[parameter]*
 
 
 # Custom Objects
@@ -273,19 +278,51 @@ Send websocket-message to specified server. To use this node, you will need to a
 
 # Toggles
 Effects that can be turned on/off by triggering the same node multiple times
+
 ## Toggle Prop
-Set prop visibility
+Sets or toggles the visibility of a prop
+- **Prop** - Prop to adjust, loaded from the Props menu
+- **Status** - Behaviour of node to toggle, or set visibility on or off.
+
 ## Spinner
-Spin avatar around
+Toggles avatar spinning on or off.
+- **Spin Speed** - Speed of the spin. Number or *[parameter]*. This value can also be negative to spin the opposite way.
+
 ## Water
-Turn on water
+Toggles the water effect on or off.
+- **Direction** - Direction of water to toggle (front, top, left, or right)
+- **Water color** - Color of the water
+- **Opacity** - Transparency of the water
+
 ## Slime
-Turn on slime
+Toggles the slime liquid effect on or off.
+- **Slime color** - Color of the slime
+- **Absorption** - The amount of light absorbed in the liquid volume. Visually darkens all colors except tho the selected liquid color
+- **Scattering** - The amount of light being scattered byt the liquid volume. Visually adds a fog to the fluid volume. Max value makes the liquid opaque.
+
 ## Wind
 Turn on VRM springbone wind
+- **Wind Direction** - Left, right, front, back, or up
+- **Wind Power** - Power of wind effect
+
+## Rain
+Toggles 2D rain effect on or off. Supports 5 concurrent rain effects active at once. Toggling rain off will stop the emitter, but will not clear the already created particles
+- **Rain Slot** - Rain slot to toggle
+- **Rain Type** - Whether emitter behaviour should like rain, snow, or leaves falling
+- **Rain Texture** - PNG file to use as particle graphic
+- **Density** - Density of rain particles
+- **Speed** - Simulation speed
+- **Size** - Size of the particles
 
 
-# Lovense Integration
+# Integrations
+
+## VTSPot TTS
+Sends a messatge to the VTSPog application. The application needs to be running and correctly configured.
+- **Target** - Whether to use TTS or AI voice
+- **Message** - Message to send. Text or *\<parameter\>*
+- **User's name** - Username for VTSPog to use (only applies to AI). Text or *\<parameter\>*
+
 ## Lovense Action
 [[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_lovenseaction.png|alt=LovenseActionNode]]
 
@@ -312,17 +349,28 @@ Although **Seconds** doesn't support millisecond input, you can trigger the node
 # Avatar Settings
 
 ## Blendshape Tracking
-Set blendshape tracking status
+Enables or disables VMC, ARKit, and lipsync-based blendshape tracking.
 
 ## Blendshape
-Set blendshape override value
+Sets existing or non-existing Blendshape Clip value. This will override blendshape tracking.
+
+Only works with Blendshape Clips—Mesh blendshapes are not supported by this node.
+- **Blendshape name** - Name of the blendshape to set (does not take parameters)
+- **Blendshape value** - Value for the blendshape between 0 and 100. 0 will remove the Blendshape-override (you should use the Expression Mapper if you need to set blendshapes to 0). Number or *[parameter]*
+- **Smooth Multiplier** - How smoothly will the blendshape turn on. 0 is instant, while 1 will be very smooth
+- **Use as toggle** - Tuggles turn themselves off when triggered a second time
 
 ## Reset ARKit
+Resets ARKit tracking
 
 ## Reset All Blendshapes
+Resets all blendshapes that have been set with the Blendshape node.
 
 ## Bone Reset
-Reset a humanoid bone
+Reset a specified humanoid bone
+- **Bone to Reset** - Avatar bone to reset
+- **Reset Position** - Resets bone's rotation
+- **Reset Scale** - Resets the scale of the bone
 
 ## Object Reset
 Reset avatar's child object by name
