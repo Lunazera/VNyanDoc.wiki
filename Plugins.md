@@ -5,6 +5,11 @@ To use the mods in VNyan you'll need to drop the new DLLs to VNyan's folder unde
 
 You'll also need to go to the Misc-settings in VNyan and click the toggle to allow loading 3rd party mods/plugins. Finally restart VNyan
 
+## Plugin system features
+- Plugin auto-start
+- Plugins can register their own buttons in the Plugins button list
+- Plugins can have their own settings window.
+
 ## Creating Plugins or Mods
 To use custom unity scripts in your props, custom objects, worlds etc you'll need to create a C# Assembly. The steps to do this are relatively simple but you'll need to make sure you have the correct versions of applications and libraries or things will not work
 
@@ -36,3 +41,6 @@ Once you're done with your classes you need to build a Release-version of the li
 After you have the DLL file, all you need to do is drop that DLL in your Unity-project where you have your prop or custom item. Once the DLL has loaded into Unity, there should be a small arrow on its icon in Assets-folder. By clicking that it'll show all the scripts inside the dll. Now you can simply drag and drop them on your components.
 
 Finally export your custom object.
+
+## Example Plugin
+Download ExamplePlugin.zip and drop the 2 files in release folder to the `Items\Assemblies`. This will then add a button to the new plugin window. You can click the button and it'll open/close a test window you can drag around.

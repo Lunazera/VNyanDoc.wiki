@@ -1,5 +1,48 @@
 ## VNyan Releases
 
+### v1.3.3c
+- Adds VMC support for VRM1 eye tracking
+
+### v1.3.3b
+- Added Record Animation-node for recording Unity anim-files
+- Added Save Pose-node for saving VNyan Poses
+- Added API for receiving http post-messages and node for handling them
+- Added vrm1 eye bone-support
+- Added VMC Status-node for detecting VMC connections/disconnections
+- Added breathe factor to arm sway
+- Added Plugins-window
+- Added auto start functionality for plugins
+- Added Settings and UI interfaces to the plugin-interface
+- Fixed 7tv emotes
+- Fixed updating of sliders' input fields on gizmo movements
+
+*regarding plugins*
+- adds plugin auto-starters
+- adds plugins button list where plugins can register their own button to open config windows
+- adds way to instantiate a UI prefab (ie a settings window) into VNyan's UI-container
+- Includes an ExamplePlugin.zip which contains an example source, unity asset for creating a custom object that autostarts the plugin and then release versions.
+
+### v1.3.2
+- Added web camera mode selector
+- Added threshold slider for linked eye blink
+- Added breathing as builtin feature
+- Added arm sway as builtin feature
+- Added support for incoming VRChat avatar parameters through OSC receiver
+- Added toggle to disable tracking effects to Play Animation-node
+- Fixed CObject removal related bugs
+- Fixed Expression-menu's blendshape value rounding errors
+- Added runtime pendulum support to VNyanInterface
+
+### v1.3.1b
+- Fixed ragdolling on vrm0 and vrm1 models when Expressive body tilt is on
+
+### v1.3.1
+- Added GameObject picker dialog
+- Added search to Monitor-window
+- Added Old VHS post processing effect node
+-Added Nile's Live2d-style body movement as builtin feature (Expressive body tilt)
+- Added PoseLayer-support to AvatarInterface of VNyanInterface.dll
+
 ### v1.3.0
 released December 17 2023
 - Added Camera Motions: Tilt and Orbit
