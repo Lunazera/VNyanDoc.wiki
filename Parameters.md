@@ -52,6 +52,13 @@ VNyan listens to either of these specific OSC-addresses:
 
 The first argument (name) will be the Parameter name that VNyan will store the value into. The second argument (value) will be the actual value stored in the parameter. The OSC-messages can also be bundled instead of being sent as individual messages. Note that the parameter name and value shouldn't be sent as part of the OSC-address, but as arguments.
 
+## VRChat OSC Parameters
+VNyan will listen for incoming VRChat avater parameter through the OSC receiver, meaning many VRChat applications could be adapted to work with VNyan. This will occur automatically, and when working you should see these parameters show up in the monitor. This also will include sub-address hierarchies in the parameter name.
+
+These OSC parameters would typically follow the following address formats:
+- `/avatar/parameters/ParameterName (float value)`
+- `/avatar/parameters/sub-address/ParameterName (float value)`
+
 # Hand Gestures
 VNyan has hand gesture support that responds to your model's hands. It reads the local rotations of your left and right hands after tracking is applied, so it should be compatible across different types VR trackers. The detected gestures are stored in the builtin parameters _righthandgesture and _lefthandgesture.
 
