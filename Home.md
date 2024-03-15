@@ -21,7 +21,6 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ## [[VNyan SDK]]
 
 ## [[Community Resources]]
-### [[VTuber Tech Tuesday Streams]]
 ## [[Plugins]]
 
 ## [[Release Notes]]
