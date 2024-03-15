@@ -20,7 +20,6 @@
 ## [[VNYan SDK]]
 
 ## [[Community Resources]]
-### [[VTuber Tech Tuesday Streams]]
 ## [[Plugins]]
 
 ## [[Release Notes]]
