@@ -1,6 +1,7 @@
 ## VNyan Releases
 
 ### v1.3.4
+released March 17 2024
 - Added more precise shadows for builtin directional light
 - Added Wait-node
 - Added Toast for showing popup messages for certain actions
@@ -9,9 +10,11 @@
 - Fixed LeapMotion fingers when avatar position was rotated
 
 ### v1.3.3c
+released Feburary 25 2024
 - Adds VMC support for VRM1 eye tracking
 
 ### v1.3.3b
+released Feburary 25 2024
 - Added Record Animation-node for recording Unity anim-files
 - Added Save Pose-node for saving VNyan Poses
 - Added API for receiving http post-messages and node for handling them
@@ -31,6 +34,7 @@
 - Includes an ExamplePlugin.zip which contains an example source, unity asset for creating a custom object that autostarts the plugin and then release versions.
 
 ### v1.3.2
+released Feburary 4 2024
 - Added web camera mode selector
 - Added threshold slider for linked eye blink
 - Added breathing as builtin feature
@@ -42,9 +46,11 @@
 - Added runtime pendulum support to VNyanInterface
 
 ### v1.3.1b
+released January 14 2024
 - Fixed ragdolling on vrm0 and vrm1 models when Expressive body tilt is on
 
 ### v1.3.1
+released January 14 2024
 - Added GameObject picker dialog
 - Added search to Monitor-window
 - Added Old VHS post processing effect node
