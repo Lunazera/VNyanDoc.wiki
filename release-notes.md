@@ -1,5 +1,13 @@
 ## VNyan Releases
 
+### v1.3.4
+- Added more precise shadows for builtin directional light
+- Added Wait-node
+- Added Toast for showing popup messages for certain actions
+- Added Tracking Effect Status-node for stopping tracking effects
+- Fixed MMD Animation music desync issues
+- Fixed LeapMotion fingers when avatar position was rotated
+
 ### v1.3.3c
 - Adds VMC support for VRM1 eye tracking
 
