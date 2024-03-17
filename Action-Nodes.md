@@ -412,6 +412,9 @@ Set Avatar's child object's visibility
 
 ## Avatar Position
 
+## Tracking Effect Status
+Allows disabling Tracking Effects and turning them back on. Doesn't allow activating Tracking Effects that have been disabled in the Tracking Effect Settings.
+
 # Various 
 ## Time Scale
 Adjust physics time scale
