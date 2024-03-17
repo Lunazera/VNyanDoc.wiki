@@ -267,7 +267,9 @@ Generally works by checking every frame if **Milliseconds to Trigger** has elaps
 Setting the timer to 0ms will ensure that the timer will trigger every frame. For graphs that you want to have running constantly and don't want skipping to occur, for instance if you are animating bone rotations on your avatar, best practice is to set the timer for 0ms.
 
 ## Call Trigger
-Execute trigger either in-place or next frame
+Signals the Trigger callback node with specific name either instantly, or on the next frame. This allows the creation of 'functions'. Triggers are shared between all graphs.
+- **Trigger Name** - Name of the trigger to call
+- **When to trigger** - Should the trigger be called now/in place, or next frame. When multiple Call Trigger nodes are set to execute now, the triggers are called synchronously according to the order of execution.
 
 ## Websocket Message
 
