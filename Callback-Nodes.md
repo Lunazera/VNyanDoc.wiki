@@ -190,3 +190,8 @@ Triggers whenever Leap Motion tracking status of either left or right hands chan
 **Note**
 
 If the Mirror Hands setting is enabled in your Leap Motion Tracking settings, this will not be reflected by the **Hand** setting and you will find that the node will trigger for the opposite hands. In those cases, flip the Left/Right setting around.
+
+## VMC Status
+Triggers on VMC Layer status change
+- **VMC Layer** Select which layer to listen and trigger on status change
+- **Tracking Status** Select whether to trigger on 'connected' or 'disconnected' status change.

@@ -149,6 +149,9 @@ A tutorial for how to create VNyan Poses can be found here: https://www.youtube.
 ## Clear Pose
 Clears the loaded VNyan Pose
 
+## Save Pose
+Saves current avatar bone rotations as VNYan Pose that can be loaded later.
+
 ## Play Animation
 [[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_playanimation.png|alt=PlayAnimationNode]]
 
@@ -167,6 +170,9 @@ Sets animation injector playback speed
 
 ## Stop Animation
 Stops currently playing VNyan motions
+
+## Record Animation
+Records a specified amount of time (in ms) and saves that as a unity humanoid anim-file. Writing the file takes a lot of resources so it's not recommended to use this while streaming.
 
 ## Play MMD motion
 [[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_playMMD.png|alt=PlayMMDNode]]
