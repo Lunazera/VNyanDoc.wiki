@@ -12,6 +12,30 @@ There are also settings specific for the placement of food items here.
 ## Pendulum Chains
 VNyan features a Pendulum chain physics system. These can be used to create things like eye wobbles, flowy arm or rig movements, or more!
 
+### How to create a Chain
+Use the *Amount of Pendulums* slider to set how long you want your pendulum, and then press *Add Chain*. The chain length cannot be changed once created, so make sure you make it as long as you need. Generally it's better to have the chain be a bit longer than what length you will use, as more joints will help stabilize the chain's movement.
+
+### Input Values
+Pendulum chains are moved or driven by either parameters or blendshapes. You can set multiple inputs to drive the chain by pressing the *+* icon. Set whether the input is a parameter or a blendshape, and what name it should be listening for. Movement will always be based on the first point in the chain.
+
+- *Multiplier* scales how much the input values move the chain. Setting a negative scale number here will also reverse the driven motion.
+- *Effect* sets whether the parameter will move the chain horizontally, or rotate the angle of the chain. When using Pos X, the whole chain will sway and come to rest in a vertical line. When using angle, the whole chain will rotate and sway, but come to rest at that new rotation. This might be useful if you want parameter changes to maintain some change in movement.
+
+### Output Values
+You can set multiple outputs from your pendulum chain which can either affect a blendshape, parameter, or the rotation of a game object attached to your model.
+
+- *Bone #* sets which pendulum bone to use. Bone # **1** corresponds to the first bone or point in the chain, however as this is used to drive the chain it will not give you any useful output. Instead, start with at least bone # **2**.
+- *Blendshape/Negative Blendshape* will have the pendulum bone drive two opposing blendshape values. This can be useful if you have two blendshapes you want to correspond with movement back and forth.
+- *Parameter* will have the pendulum bone output into your named parameter, allowing you to use that in other graphs. *Multiplier* scales this output if you need the bone to result in larger number changes, and *Offset* additively shifts this parameter (for example, if you wanted the bone to output values around a rest value of 5, you would put 5 for your offset).
+- *Avatar GameObject* will have the pendulum bone transform a game object attached to your avatar. This could be your model's main skeleton bone, additional bones like for ears or a tail, or any prop. You can choose to transform the rotation in the X, Y, or Z axis.
+
+### Pendulum Settings
+These four sliders controls the physical motion of your pendulum chain.
+- *Damping*
+- *Elasticity*
+- *Physics*
+- *Inert*
+
 ## Props
 VNyan has a system for placing props on your model that you can access from the side menu. 
 
