@@ -21,7 +21,5 @@ You can connect multiple wires to each socket. The order that nodes are wired in
 * [[Action nodes|Action Nodes]] - Nodes that apply an action or effect when triggered.
 * [[Gateway and Other Nodes|Conditional Nodes]] - Conditional Nodes and Nodes with more specific or complex operations
 
-## Parameters
+## [[Parameters|Parameters]]
 Most node input fields are able to take in parameters. For text fields (like parameter or blendshape names), use text parameters with angled brackets like this: `<parameter>`. You can also combine text strings with parameters within text fields (for example, if you wanted the id to be `object[parameter]`). For number fields, use number parameters with square brackets like this: `[parameter]`.
-
-* [[How parameters work?|Parameters]]
