@@ -363,7 +363,7 @@ Enables or disables VMC, ARKit, and lipsync-based blendshape tracking.
 Sets existing or non-existing Blendshape Clip value. This will override blendshape tracking.
 
 Only works with Blendshape Clips—Mesh blendshapes are not supported by this node.
-- **Blendshape name** - Name of the blendshape to set (does not take parameters)
+- **Blendshape name** - Name of the blendshape to set. Can take a *<parameter>*.
 - **Blendshape value** - Value for the blendshape between 0 and 100. 0 will remove the Blendshape-override (you should use the Expression Mapper if you need to set blendshapes to 0). Number or *[parameter]*
 - **Smooth Multiplier** - How smoothly will the blendshape turn on. 0 is instant, while 1 will be very smooth
 - **Use as toggle** - Tuggles turn themselves off when triggered a second time
