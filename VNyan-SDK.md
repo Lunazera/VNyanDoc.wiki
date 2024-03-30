@@ -1,5 +1,5 @@
 
-Recommended Unity version: **Unity 2020.3.48** with **[UniVRM 0.104](https://github.com/vrm-c/UniVRM/releases/tag/v0.104.0)**
+Recommended Unity version: **[Unity 2020.3.48](https://unity.com/releases/editor/whats-new/2020.3.48)** with **[UniVRM 0.104](https://github.com/vrm-c/UniVRM/releases/tag/v0.104.0)**
 
 ### VSeeFace SDK
 If you are working with the [VSeeFace SDK](https://github.com/emilianavt/VSeeFaceSDK), then it's recommended to use **Unity 2019.4.31** and **[UniVRM 0.89](https://github.com/vrm-c/UniVRM/releases/tag/v0.89.0)**
