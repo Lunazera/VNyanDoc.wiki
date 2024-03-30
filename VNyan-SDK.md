@@ -27,6 +27,7 @@ Used to link VNyan parameters to animator float parameters. You can use these to
 ### Camera Look At
 
 ### Droppable Object
+Droppable objects can collide with each other, meaning that they can pile up on top of each other over time. When making a droppable object, don't include other conflicting scripts on the object (like the Throwable Object script), otherwise collision with other dropped items might not function properly.
 
 ### Edible Item
 
