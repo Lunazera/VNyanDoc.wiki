@@ -27,6 +27,10 @@ Used to link VNyan parameters to animator float parameters. You can use these to
 ### Camera Look At
 
 ### Droppable Object
+Include this script on your game object to export the prop as a droppable object (with the extension `.vndrop`). You can set a separate game object to render on collision, allowing you to set up particle effects. You can also set whether the object should be sticky and whether they will destroy when colliding with your avatar or another object.
+
+The script expects a Rigidbody applied to the game object to work. If you want the object to collide with your avatar or other objects, you must also add a collider (either a Box or Capsule collider). The collider will need you to set a Physic Material as well. If you want audio to play upon collision, you can add an Audio Source.
+
 Droppable objects can collide with each other, meaning that they can pile up on top of each other over time. When making a droppable object, don't include other conflicting scripts on the object (like the Throwable Object script), otherwise collision with other dropped items might not function properly.
 
 ### Edible Item
@@ -54,6 +58,7 @@ Droppable objects can collide with each other, meaning that they can pile up on 
 ### Set Transform From Param
 
 ### Throwable Object
+
 
 ### UI Browser
 
