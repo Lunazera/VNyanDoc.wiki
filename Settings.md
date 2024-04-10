@@ -9,11 +9,21 @@ Unless otherwise specified, you should assume that all tracking layers are blend
 Allows you to apply a default Arm Angle onto the base layer of your model to position your arms out of T-Pose. Root Rotation will turn the root of your model if you need to adjust your model's default angle.
 
 ### Web Camera Tracking
+VNyan supports ARKit blendshape and head tracking using your Web Camera. Using this feature for expression trackig requires that your avatar has the 52 ARKit blendshape clips.
+
+Select your camera device to turn tracking on. You can change the camera settings in case a different mode works better for you. These settings are provided from your device itself, so you will only have what is available to your device.
+
+Note that *tongueOut* and *cheekPuff* blendshapes are currently not supported this way.
 
 ### ARKit Tracking
-Takes in tracking from either VTube Studio, MeowFace or iFacialMocap
+VNyan supports ARKit blendshape and head tracking from most popular phone trackers, such as VTube Studio, MeowFace or iFacialMocap. Using this feature for expression tracking requires that your avatar has the 52 ARKit blendshape clips.
+
+Select your tracking method and enter the IP address of your device found within your tracking app. Tracking will start as soon as it is found by VNyan. Connection status is indicated by the coloured dot, which will show red when it is unavailable and green when connected successfully.
 
 ### Leap Motion Tracking
+VNyan supports hand and arm tracking through Leap Motion. Make sure you have the latest firmware for your device as VNyan requires at least the Gemini version of the Leap Motion Service.
+
+For the best results with Leap Motion, it's recommended that you turn on the Arm Angle Setting to have your arms fall to the sides when tracking is lost - even when using Arm Sway.
 - Hand Speed sliders apply a smoothing transition between when tracking is lost and found.
 - Mirror Hands reverses the tracking between your left and right arms. Note that this will not be reflected in the Leap Motion nodes nor the builtin hand gesture parameters.
 
@@ -44,7 +54,6 @@ Contains sliders for multipliers applied to the breathing Speed, Rotation, model
 ### Arm Sway
 Based on graph originally developed by Hebi.
 Contains sliders for the amount of sway produced by X or Y movement and the Breathing effect, and sliders for the amount of sway added onto the Shoulder bone, Upper and Lower Arm bones, Hand bone, and finger bones.
-
 
 ## Graphics
 Various settings for VNyan display and performance
@@ -78,36 +87,53 @@ Audio device to use for lip syncing, with Gain and Smoothing sliders. VNyan supp
 
 ## Misc
 ### Camera Settings
+Allows the adjustment of your camera settings. You can move your camera position around with hotkeys + mouse controls.
+- **Focal Length** - Adjust the global camear Field of View. A smaller field of view will create greater perspective differences and a 'fish eye' effect. A larger field of view will create smaller perspective differences and a 'flatter' image.
+- **Camera Slot** - Allows saving up to 70 different camera positions. First select the camera slot which you want to set and enter the name you wish to call it. *Save Current* will store the current position of the camera in that slot. You can swap between stored camera positions with the [[Camera|Action-Nodes#camera]] node in node graphs.
+- **Load Pos** - Loads the currently selected camera position.
+
 ### Position Settings
+Allows you to change and move your avatar's position independent from the camera.
+- **Gizmo Mode** - Reveals either a move or rotate gizmo that you can use to position your avatar. This will be visible in video capture of VNyan, so be sure to turn this off afterwards.
+- **Position Slot** - Allows saving up to 70 different avatar positions. First select the position slot you want to set and enter a name for it. Once your avatar is positioned how you like it, press *Save Current*.
+- **Load Pos** - Loads the currently selected avatar position.
+
 ### Springbone Wind Settings
+
 ### Websockets
+Allows use of websocket integration, which can be used for things like Stream Decks, Streamerbot or MixItUp. *Start Receiver* will need to be checked for this to work.
+
 ### OSC Receiver Port
+VNyan can receive OSC parameters through this specified port. You can read more about OSC parameters [[here|Parameters#osc-parameters]].
+
 ### Additional Settings
-- Accumulate Blendshapes with Add instead of Max
-- Don't update avatar meshes when off screen
-- Allow 3rd party Mods/Plugins
-- Cache VSFAvatars for fast reload
-- Hide NSFW Integrations
+- **Accumulate Blendshapes with Add instead of Max**
+- **Don't update avatar meshes when off screen**
+- **Allow 3rd party Mods/Plugins**
+- **Cache VSFAvatars for fast reload**
+- **Hide NSFW Integrations** - Hides mention and display of Chaturbate and Lovense integration in VNyan.
 
-## Services
+## Integrations
+Settings for the various service integrations available for VNyan. To connect to these services, you will first need to click the corresponding login buttons in the top left of VNyan's UI.
+
 ### Twitch
+- **Settings** - Sets whether you want emotes used in chat to drop in your VNyan world around your avatar. You can specify if you'd like to whitelist/allow a selection of emotes to drop here.
+- **Redeems** - Interface for creating Channel Point Redemptions right within VNyan. Creating your redemptions in VNyan allows for a bit more control over them within VNyan.
+
 ### Youtube
+To use the Youtube integration, you'll need to specify the Channel ID (or your current live video's ID). The Channel ID is a cryptic looking number you can find by going to your Youtube channel. It'll show up in the URL. For example, `https://www.youtube.com/channel/channel_id_is_here`
+
+Alternative, you can use a Video ID. This ID can also be found from the URL: `https://www.youtube.com/watch?v=video_id_is_here`.
+
 ### Kick
+Set your Kick username here.
+
 ### Chaturbate
+To use Chaturbate, you'll need to generate an authorization token for VNyan that has rights to the Events API. You can do this by clicking the *Generate Auth Token* found in VNyan or [here](https://chaturbate.com/auth/login/?next=/statsapi/authtoken/). Paste the whole Token URL into the respective field. 
+
 ### Lovense
+VNyan supports commanding your toy using Lovense Game Mode. For this you'll need to turn on Game Mode in the Lovense Remove app on your phone. Both your PC and the Lovense Remote need to be on the same LAN for this to work.
 
-# Other Menu Settings
+Lovense Remote Game Mode lists "Local IP" and "Port". Fill those into the respective fields in VNyan.
 
-## Colliders
-
-## Effects
-
-## Lights
-
-## Load Avatar
-
-## Load World
-
-## Monitor
-
-## Help
+Game Mode needs to be active in your Lovense Remote app so you will need to leave that screen on while using it.
