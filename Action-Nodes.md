@@ -21,6 +21,21 @@ Throw item at avatar
 **Item Tag**
 > Item tag for Collision-node's filtering. Empty = not in use
 
+**Scale**
+> Scale multiplier to apply to the items
+
+**Throw Direction**
+> Specify direction where items are thrown from
+
+**Throw Target**
+> Throw target avatar bone
+
+**Throw Height**
+> Height added to throw target
+
+**Force**
+> Force applied to throwable
+
 ## Food
 Spawn food item
 ### Node Fields
@@ -35,6 +50,34 @@ Spawn food item
 
 ## Drop Item
 Drop item on avatar
+### Node Fields
+**Item**
+> List of items. Loaded from items\droppables-directory
+
+**Destroy after seconds**
+> Seconds after which item will be removed. Can also take parameter
+
+**Amount**
+> Amount of items to drop or parameter
+
+**Random Spawn**
+> Randomize spawning instead of directly dropping on avatar
+
+**Volume**
+> Volume multiplier applied to all audio sources in thrown items
+
+**Override Mass**
+> Override mass specified in droppable's rigidbody
+
+**Override Drag**
+> Override drag specified in droppable's rigidbody
+
+**Item Tag**
+> Item tag for Collision-node's filtering. Empty = not in use
+
+**Scale**
+> Scale multiplier for items
+
 ## Confetti
 Blast confetti
 ## Bonk
@@ -43,14 +86,74 @@ Bonk avatar with baseball bat
 Headpat avatar
 ## Yeet
 Yeet avatar
+### Node Fields
+**Yeet Power**
+> Amount of power to apply to the yeet
+
+**Seconds to respawn**
+> Seconds to wait until respawning
+
 ## Play Sound
 Play sound effect
+### Node Fields
+**Sound File**
+> Sound file to play (mp3, ogg o*r wav)
+
+**Volume**
+> Volume multiplier
+
+**Duration in milliseconds**
+> Milliseconds to play of the audio
+
+**Fade Out in milliseconds**
+> Fade volume out during milliseconds
+
 ## Load Avatar
 Load avatar file
+### Node Fields
+**Avatar File**
+> Avatar file to load
+
 ## Load World
 Load world
+### Node Fields
+**World File**
+> World file to load
+
+## Play MMD motion
+Plays VMD motion on avatar and camera
+### Node Fields
+**VMD File**
+> Character motion file
+
+**Camera VMD File**
+> Camera motion file. Requires Character motion to work
+
+**Music File**
+> Music to play during motion
+
+**Volume**
+> Volume multiplier for music
+
+**Lipsync from motion**
+> Apply lipsync blendshapes from motion
+
+**Head Stiffness**
+> How much the head moves according to motion
+
+**Camera Y-adjust**
+> Multiplier to move camera along Y-axis
+
+**Distance multiplier**
+> Multiplier for camera distance
+
+## Stop MMD motion
+Stops currently playing MMD motion
+
 ## Camera
 Swap active camera
+
+
 ## Start Timer
 Start a timer
 ## Call Trigger

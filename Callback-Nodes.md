@@ -5,6 +5,12 @@ Triggers on channel point redeems.
 **[message]**
 > Contains redeem message converted to number
 
+**&lt;username&gt;**
+> Contains user's Twitch display name
+
+**&lt;message&gt;**
+> Contains optional message of redeem
+
 ### Node Fields
 **Redeem Name**
 > Case-sensitive name of the channel point redeem
@@ -15,6 +21,12 @@ Triggers on bits received. Built-in parameter [message] contains amount of bits.
 **[message]**
 > Contains amount of bits
 
+**&lt;username&gt;**
+> Contains user's Twitch display name
+
+**&lt;message&gt;**
+> Contains chat message
+
 ### Node Fields
 **Min Bits**
 > Minimum amount of bits to trigger
@@ -24,12 +36,21 @@ Triggers on bits received. Built-in parameter [message] contains amount of bits.
 
 ## Subscriptions
 Triggers once per subscription.
+### Parameters
+**&lt;username&gt;**
+> Contains user's Twitch display name
 
 ## Follows
 Triggers on new follow.
+### Parameters
+**&lt;username&gt;**
+> Contains user's Twitch display name
 
 ## Raids
 Triggers on incoming raids.
+### Parameters
+**&lt;username&gt;**
+> Contains user's Twitch display name
 
 ### Node Fields
 **Min Raiders**
@@ -47,10 +68,33 @@ Triggers on Hype Train status change.
 
 ## Commands
 Triggers on chat commands starting with !-character.
+### Parameters
+**&lt;username&gt;**
+> Contains user's Twitch display name
+
 ### Node Fields
 **Command**
 > Command to trigger
 
+**Userlevel**
+> Userlevel required to trigger
+
+**Allowed username**
+> Only allow specific username to trigger
+
+**Excluded username**
+> Exclude specific username from triggering
+
+## Chat message
+Triggers on every chat message
+### Parameters
+**&lt;username&gt;**
+> Contains user's Twitch display name
+
+**&lt;message&gt;**
+> Contains the chat message
+
+### Node Fields
 **Userlevel**
 > Userlevel required to trigger
 
@@ -96,3 +140,12 @@ Triggers on collision
 
 **Item Tag Filter**
 > Filter by item type specified in item spawn-node. Empty will trigger on every item.
+
+## Leap Motion Status
+Triggers whenever tracking status of hands change
+### Node Fields
+**Hand**
+> Which hand to react to
+
+**Tracking Status**
+> Which status to react to
