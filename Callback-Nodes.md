@@ -123,7 +123,7 @@ Triggers when user joins Chaturbate fanclub
 
 # Other Callbacks
 ## WebSocket
-[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_websocket.png|alt=WebsocketNode]]
+[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_websocket.png|alt=WebsocketNode]]
 
 Triggers on WebSocket Command. To use this node, you will need to activate the WebSockets Receiver under `Settings > Misc > WebSockets`. 
 - **Command Text** - Node will trigger if received command equals the text

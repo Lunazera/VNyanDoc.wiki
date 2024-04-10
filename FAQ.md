@@ -80,7 +80,7 @@ This is the menu where you can create new blendshapes for your model by mixing t
 
 And you're done in blender! You can use the preview sliders to see how the new blendshapes look. Export your model by going to File > Export > VRM
 
-Attached here is a graph setup to control these new Brow blendshapes: [VRoid Simple Brows Graph](https://github.com/Lunazera/VNyanDoc/blob/main/extras/VRoid_Simple_Brows.json)
+Attached here is a graph setup to control these new Brow blendshapes: [VRoid Simple Brows Graph](https://github.com/Suvidriel/VNyanDoc/blob/main/extras/VRoid_Simple_Brows.json)
 
 
 ## How do I make my ears move/wiggle?

@@ -20,7 +20,7 @@ Types of Action Nodes:
 These are all nodes that will perform actions when they are triggered
 
 ## Throw Item
-[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_throwitem.png|alt=ThrowItemNode]]
+[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_throwitem.png|alt=ThrowItemNode]]
 
 Throw item at avatar
 
@@ -116,7 +116,7 @@ Play sound effect
 - **Duration in milliseconds** - Milliseconds to play of the audio
 - **Fade Out in milliseconds** - Fade volume out during milliseconds
 ## Play Music
-[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_playmusic.png|alt=PlayMusicNode]]
+[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_playmusic.png|alt=PlayMusicNode]]
 
 Starts playing an audio file. Only one audio file can play at a time
 - **Sound File** - Sound file to play
@@ -136,7 +136,7 @@ Load world
 
 # Animations
 ## Set Pose
-[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_pose.png|alt=PoseNode]]
+[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_pose.png|alt=PoseNode]]
 
 Loads and sets VNyan Pose on Avatar. VNyan Poses are JSON files that can be created with the VNyan SDK.
 - **Pose** - Pose JSON file. 
@@ -153,7 +153,7 @@ Clears the loaded VNyan Pose
 Saves current avatar bone rotations as VNYan Pose that can be loaded later.
 
 ## Play Animation
-[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_playanimation.png|alt=PlayAnimationNode]]
+[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_playanimation.png|alt=PlayAnimationNode]]
 
 Plays VNyan Animation on avatar
 - **Animation to Play** - Animation file from Items/Animations directory
@@ -163,7 +163,7 @@ Plays VNyan Animation on avatar
 - **Smooth milliseconds** - Number or *[parameter]*
 
 ## Set Animation Speed
-[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_animationspeed.png|alt=AnimationSpeedNode]]
+[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_animationspeed.png|alt=AnimationSpeedNode]]
 
 Sets animation injector playback speed
 - **Speed** - Speed to set for animation playback. Can be negative as well. Number or *[parameter]*
@@ -175,7 +175,7 @@ Stops currently playing VNyan motions
 Records a specified amount of time (in ms) and saves that as a unity humanoid anim-file. Writing the file takes a lot of resources so it's not recommended to use this while streaming.
 
 ## Play MMD motion
-[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_playMMD.png|alt=PlayMMDNode]]
+[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_playMMD.png|alt=PlayMMDNode]]
 
 Plays VMD motion on avatar and camera. Note that not all motions play well on Unity humanoid rigs without more precise retargeting. If your motion doesnt work then it might be better to use tools like MMD4Mecanim and then add the motion to vsfavatar.
 
@@ -194,7 +194,7 @@ Stops currently playing MMD motion
 
 # Camera Nodes
 ## Camera
-[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_camera.png|alt=CameraNode]]
+[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_camera.png|alt=CameraNode]]
 
 Swaps camera to saved camera position. Camera positons can be set in Settings.
 - **Camera** - Camera to activate. Number or *[parameter]*
@@ -229,7 +229,7 @@ Sets camera's focal length to given value
 
 # Custom Objects
 ## Spawn CObject
-[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_spawncustomobject.node.png|alt=SpawnCObjectNode]]
+[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_spawncustomobject.node.png|alt=SpawnCObjectNode]]
 
 Spawns Custom Object to specific coordinates
 - **Item** - List of items that can spawn. Item will be picked randomly from the selected in the list.
@@ -279,7 +279,7 @@ Signals the Trigger callback node with specific name either instantly, or on the
 
 ## Websocket Message
 
-[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_websocketmessage.png|alt=WebsocketMessageNode]]
+[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_websocketmessage.png|alt=WebsocketMessageNode]]
 
 Send websocket-message to specified server. To use this node, you will need to activate the WebSockets Receiver under `Settings > Misc > WebSockets`. 
 
@@ -332,7 +332,7 @@ Sends a messatge to the VTSPog application. The application needs to be running 
 - **User's name** - Username for VTSPog to use (only applies to AI). Text or *\<parameter\>*
 
 ## Lovense Action
-[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_lovenseaction.png|alt=LovenseActionNode]]
+[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_lovenseaction.png|alt=LovenseActionNode]]
 
 Sends an action to Lovense toy
 
@@ -345,7 +345,7 @@ Sends an action to Lovense toy
 Although **Seconds** doesn't support millisecond input, you can trigger the node at intervals smaller than a second.
 
 ## Lovense Preset
-[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_lovensepreset.png|alt=LovensePresetNode]]
+[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_lovensepreset.png|alt=LovensePresetNode]]
 
 Starts a preset on Lovense toy. The presets must be defined in Lovense Remote-app.
 - **Preset name** - Name of the preset. Currently only the 4 builtin presets (pulse, wave, firewoorks, earthquake) are supported by Lovense Remote
@@ -384,7 +384,7 @@ Reset a specified humanoid bone
 Reset avatar's child object by name
 
 ## Bone Rotation
-[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_bonerotation.png||alt=BoneRotationNode]]
+[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_bonerotation.png||alt=BoneRotationNode]]
 
 Set bone's rotation, overriding tracking and animations.
 - **Bone to Rotate** - Avatar bone to rotate
@@ -394,7 +394,7 @@ Set bone's rotation, overriding tracking and animations.
 - **Is Toggle** - Should this node be treated as a toggle?
 
 ## Additive Bone Rotation
-[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_addbonerotation.png|alt=AdditiveBoneRotationNode]]
+[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_addbonerotation.png|alt=AdditiveBoneRotationNode]]
 
 Adds rotation to bone after tracking and animations.
 - **Bone to Rotate** - Avatar bone to rotate
@@ -477,7 +477,7 @@ Randomize parameter value
 ## Transform to Param
 Read object's transform to parameters
 ## Tracker to Param
-[[https://github.com/Lunazera/VNyanDoc/blob/main/images/nodes/node_trackerparam.png|alt=TrackertoParamNode]]
+[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_trackerparam.png|alt=TrackertoParamNode]]
 
 Copies tracker's transform to parameters
 - **Tracker to Read** - The target tracker to read
